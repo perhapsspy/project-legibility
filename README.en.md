@@ -32,7 +32,7 @@ claude plugin marketplace add perhapsspy/codex-plugins
 claude plugin install project-legibility@perhapsspy
 ```
 
-Both clients use the same ten skills. In Claude Code, an explicit invocation is `/project-legibility:project-context`. During local development, `/reload-plugins` loads saved changes.
+Both clients use the same skills. In Claude Code, an explicit invocation is `/project-legibility:project-context`. During local development, `/reload-plugins` loads saved changes.
 
 Check the installation with `claude plugin details project-legibility`. For local development, load the package from the repository root with `claude --plugin-dir ./plugins/project-legibility`.
 

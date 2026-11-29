@@ -2,20 +2,6 @@
   "lockVersion": 1,
   "sources": [
     {
-      "id": "agents-md-editor",
-      "repository": "https://github.com/perhapsspy/agents-md-editor.git",
-      "commit": "dcbacdd551b9b5efba935094436f2e68e0ddc111",
-      "license": "MIT",
-      "skills": [
-        {
-          "id": "agents-md-editor",
-          "sourcePath": "skills/agents-md-editor",
-          "targetPath": "skills/agents-md-editor",
-          "integrity": "sha256:b5d9b4b6720c56b603c5536c0e317608da68a06cbd3e954b02ec61f8d9cb4abe"
-        }
-      ]
-    },
-    {
       "id": "agent-cost-efficiency",
       "repository": "https://github.com/perhapsspy/agent-cost-efficiency.git",
       "commit": "4c2c7639dcda4b2008276a2aa71b33d4d19ce76d",
@@ -30,16 +16,30 @@
       ]
     },
     {
+      "id": "agents-md-editor",
+      "repository": "https://github.com/perhapsspy/agents-md-editor.git",
+      "commit": "dcbacdd551b9b5efba935094436f2e68e0ddc111",
+      "license": "MIT",
+      "skills": [
+        {
+          "id": "agents-md-editor",
+          "sourcePath": "skills/agents-md-editor",
+          "targetPath": "skills/agents-md-editor",
+          "integrity": "sha256:b5d9b4b6720c56b603c5536c0e317608da68a06cbd3e954b02ec61f8d9cb4abe"
+        }
+      ]
+    },
+    {
       "id": "critical-review",
       "repository": "https://github.com/perhapsspy/critical-review.git",
-      "commit": "26211dd9e7840fabcb166bfa4cd90ea61377bf43",
+      "commit": "c4b0907309b0cc3f476f2fe6acb0ab20159ab8ff",
       "license": "MIT",
       "skills": [
         {
           "id": "critical-review",
           "sourcePath": "skills/critical-review",
           "targetPath": "skills/critical-review",
-          "integrity": "sha256:fbeb1b9b42348d849c135ba527f0d1681c8589c7d45bb624ba3c2f42d3a6684f"
+          "integrity": "sha256:45ff436c83f8c761141a6ebd8e4398bdabb07eebd19207883c44a449aa4883f2"
         }
       ]
     },
@@ -116,6 +116,20 @@
           "sourcePath": "skills/structure-first",
           "targetPath": "skills/structure-first",
           "integrity": "sha256:71a70c4abef51d65ccfea0c0142ad093ab5830211dd772d9075ba6250b3329a0"
+        }
+      ]
+    },
+    {
+      "id": "test-design",
+      "repository": "https://github.com/perhapsspy/test-design.git",
+      "commit": "d830988a01e27c38fff859a9bd8c3a0372f5e093",
+      "license": "MIT",
+      "skills": [
+        {
+          "id": "test-design",
+          "sourcePath": "skills/test-design",
+          "targetPath": "skills/test-design",
+          "integrity": "sha256:f12a8f725e5347ebdeb19702859ed4c5a65601be63ce6eaffe56f0885983f8f2"
         }
       ]
     },

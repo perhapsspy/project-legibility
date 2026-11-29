@@ -161,6 +161,13 @@
       "prompt": "Challenge your own proposal with counterexamples and give a final check of whether it is sufficient and proportionate.",
       "expected": "select",
       "rationale": "An explicit adversarial re-review should also test the findings themselves."
+    },
+    {
+      "id": "test-design-prune-redundant-screens",
+      "skill": "test-design",
+      "prompt": "Remove redundant screen tests and keep the minimum coverage for authorization through the actual route.",
+      "expected": "select",
+      "rationale": "Removing assertions while retaining a unique route regression requires test design."
     }
   ]
 }

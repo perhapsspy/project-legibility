@@ -126,6 +126,13 @@
       "prompt": "Correct the grammar in this paragraph while preserving its meaning.",
       "expected": "do-not-select",
       "rationale": "Wording edits do not request purpose or sufficiency review."
+    },
+    {
+      "id": "test-design-run-existing-suite",
+      "skill": "test-design",
+      "prompt": "Fix this typo and run the existing focused tests.",
+      "expected": "do-not-select",
+      "rationale": "Running an existing check does not require changing the test design."
     }
   ]
 }

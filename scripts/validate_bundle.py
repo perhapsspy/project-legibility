@@ -39,6 +39,7 @@ EXPECTED_SKILLS = (
     "purpose-first-design",
     "source-owner-audit",
     "structure-first",
+    "test-design",
     "tighten-docs",
 )
 EXPECTED_SOURCE_SKILLS = {
@@ -50,6 +51,7 @@ EXPECTED_SOURCE_SKILLS = {
     "purpose-first-design": ("purpose-first-design",),
     "source-owner-audit": ("source-owner-audit",),
     "structure-first": ("structure-first",),
+    "test-design": ("test-design",),
     "tighten-docs": ("tighten-docs",),
 }
 EXPECTED_REPOSITORIES = {

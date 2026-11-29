@@ -4,6 +4,16 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.20.0] - 2026-11-29
+
+### Added
+
+- `test-design` removes redundant or uninformative tests and keeps unique regression evidence at the narrowest reliable boundary. It does not apply to routine implementation or merely running existing checks.
+
+### Changed
+
+- `critical-review` traces material claims from the real entry point through the decision or mutation owner to the observable outcome, and looks for a consequential wrong behavior that the current evidence would still pass.
+
 ## [0.19.0] - 2026-11-24
 
 ### Changed

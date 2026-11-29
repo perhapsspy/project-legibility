@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Design"
+  short_description: "Write useful tests and remove redundant checks"
+  default_prompt: "Use $test-design to identify meaningful regressions, choose the cheapest reliable checks, and remove tests with no distinct value."

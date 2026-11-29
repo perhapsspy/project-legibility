@@ -28,6 +28,8 @@ Tie a proposed procedure, endpoint, script, abstraction, guard, or document to a
 
 ## Obtain evidence that can change the conclusion
 
+When a material conclusion rests on evidence, trace one relevant path from a supported user or consumer entry point through whoever actually makes the decision or changes state to the observable result. Ask what consequentially wrong behavior could still pass the current checks. Reuse evidence that rules it out; otherwise, obtain the smallest check that distinguishes it or narrow the conclusion.
+
 Choose the smallest relevant experiment, measurement, or rendered inspection. Check actual external connections and side effects before an experiment; environment names alone do not establish safety. Compare performance under the same environment, inputs, and workload. If a fixture or environment defect contaminates evidence, withdraw affected conclusions and recheck after correction; retain evidence outside its impact. Reuse checks still valid for the current revision and scope, while independently evaluating their interpretation. Avoid redundant checks and tests that do not establish the claimed contract.
 
 Separate source facts, observed execution, inference, and unverified claims. Reproducing a defect does not establish an incident's root cause. A successful registration, scheduled job, write, or test does not prove the user outcome or complete requirement. For a requested independent pass, provide the original request and minimum raw artifacts and evidence without steering it toward the author's conclusion. Honor the requested method without making a model, role scheme, or fixed parallel count mandatory.
