@@ -7,7 +7,7 @@ All listed sources use the MIT License; the license text is included in `LICENSE
 
 | Canonical source | Commit | Bundled skills | License |
 |---|---|---|---|
-| [agent-cost-efficiency](https://github.com/perhapsspy/agent-cost-efficiency) | [`4c2c7639dcda`](https://github.com/perhapsspy/agent-cost-efficiency/commit/4c2c7639dcda4b2008276a2aa71b33d4d19ce76d) | `agent-cost-efficiency` | MIT |
+| [agent-cost-efficiency](https://github.com/perhapsspy/agent-cost-efficiency) | [`ee4836365b71`](https://github.com/perhapsspy/agent-cost-efficiency/commit/ee4836365b719b44c07bf9edabdb1aabfb1e83e1) | `agent-cost-efficiency` | MIT |
 | [agents-md-editor](https://github.com/perhapsspy/agents-md-editor) | [`dcbacdd551b9`](https://github.com/perhapsspy/agents-md-editor/commit/dcbacdd551b9b5efba935094436f2e68e0ddc111) | `agents-md-editor` | MIT |
 | [critical-review](https://github.com/perhapsspy/critical-review) | [`c4b0907309b0`](https://github.com/perhapsspy/critical-review/commit/c4b0907309b0cc3f476f2fe6acb0ab20159ab8ff) | `critical-review` | MIT |
 | [interactive-state-flow](https://github.com/perhapsspy/interactive-state-flow) | [`c5cf6f916d23`](https://github.com/perhapsspy/interactive-state-flow/commit/c5cf6f916d23b890139df5ec79b54c232eba72d7) | `interactive-state-flow` | MIT |

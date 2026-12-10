@@ -4,6 +4,12 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.20.1] - 2026-12-10
+
+### Fixed
+
+- `agent-cost-efficiency`: Verifies that narrower reads still find known changes and failures after resuming. Sets a budget for the entire browser verification loop, separates state checks from visual judgments, and avoids recaptures without new evidence.
+
 ## [0.20.0] - 2026-11-29
 
 ### Added
