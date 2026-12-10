@@ -4,6 +4,12 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.20.2] - 2026-12-10
+
+### Fixed
+
+- `project-context`: Consults the relevant canonical source first and updates it when a reusable rule changes instead of leaving the change in task history.
+
 ## [0.20.1] - 2026-12-10
 
 ### Fixed

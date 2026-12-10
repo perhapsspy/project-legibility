@@ -60,14 +60,14 @@
     {
       "id": "project-context",
       "repository": "https://github.com/perhapsspy/project-context.git",
-      "commit": "736748981e595154557e56bdd3bf6f43ed2c99ca",
+      "commit": "170733d733e98113a2e35017e156c603b0157778",
       "license": "MIT",
       "skills": [
         {
           "id": "project-context",
           "sourcePath": "skills/project-context",
           "targetPath": "skills/project-context",
-          "integrity": "sha256:d5de3bec42a39191421d10264f6698d44ca38d734bcae934ae1e14a81a6e01ab"
+          "integrity": "sha256:e258374894af614ce3e541c9fbe7c53cbbdcfe7a3b0acecd0d048d3f75b9cda0"
         },
         {
           "id": "project-context-migration",
