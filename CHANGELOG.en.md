@@ -4,6 +4,12 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.20.4] - 2026-12-12
+
+### Fixed
+
+- `project-context`: Omit discarded alternatives and lists of excluded history from handoffs.
+
 ## [0.20.3] - 2026-12-12
 
 ### Fixed
