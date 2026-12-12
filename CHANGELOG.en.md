@@ -4,6 +4,13 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.20.3] - 2026-12-12
+
+### Fixed
+
+- `project-context`: Hand off the open issue, its current source of truth, and the last verified evidence. Corrections replace prior rules; rejected alternatives stay out of active context.
+- `agent-cost-efficiency`: Check status or a delta first, then read only the details needed for changed outcomes, blockers, or time-sensitive decisions.
+
 ## [0.20.2] - 2026-12-10
 
 ### Fixed
