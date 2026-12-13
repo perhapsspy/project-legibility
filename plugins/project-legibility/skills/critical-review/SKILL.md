@@ -40,4 +40,4 @@ A review-only request ends with diagnosis. If fixes are already authorized, make
 
 ## Report a concise judgment
 
-Lead with meaningful issues in impact order, connecting each to direct evidence, the smallest needed change, and how to confirm it. Check each finding against the original criteria and counterevidence before reporting it. Separate actual issues, suggestions, and uncertainty. If no material issue is found, say so with the checked scope and remaining limits. Make the answer sufficient to judge the work without an unsolicited long report or extra tracking document.
+Lead with meaningful issues in impact order, connecting each to direct evidence, the smallest needed change, and how to confirm it. Check each finding against the original criteria and counterevidence before reporting it. Separate actual issues, suggestions, and uncertainty. If no material issue is found, state the exact revision or artifact and what was checked. Treat any required path not checked as unverified, not clean. Make the answer sufficient to judge the work without an unsolicited long report or extra tracking document.

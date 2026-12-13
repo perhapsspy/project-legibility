@@ -73,7 +73,7 @@ read, tool output, retry와 delegation을 제한한다. 재사용 가능한 증�
 
 위임이 타당할 때 agent 하나로 시작한다. 서로 독립되고 겹치지 않는 범위만 병렬화한다. 같은 조사를 중복하거나 통합 뒤 agent를 유지하거나 아직 유효한 검증을 반복하지 않는다.
 
-scope, write boundary, done condition, validation과 기대하는 compact output을 전달한다. child는 다시 위임하지 않는다.
+작업·쓰기 범위, 제외할 일, 완료 조건, 검증 근거와 짧은 반환 형식을 전달한다. 정해진 시도 뒤에도 필수 검사가 실패하면 우회하지 말고 첫 실패와 재개 조건을 보고하게 한다. 하위 담당은 다시 위임하지 않는다.
 
 ## 브라우저와 UI 루프
 

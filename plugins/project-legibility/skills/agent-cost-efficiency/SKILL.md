@@ -76,7 +76,7 @@ Delegation is not inherently cheaper. Use the narrowest named agent for bounded 
 
 When delegation is justified, start with one agent. Parallelize only independent, non-overlapping scopes. Do not duplicate the same investigation, keep agents alive after integration, or repeat still-valid validation.
 
-Prompt with scope, write boundary, done condition, validation, and expected compact output. Children must not delegate.
+Prompt with scope, write boundary, non-goals, done condition, required proof, and compact output. If a required check still fails after bounded attempts, report the first failure and what would unblock it instead of bypassing the check. Children must not delegate.
 
 ## Browser And UI Loops
 

@@ -4,6 +4,13 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.20.5] - 2026-12-13
+
+### Fixed
+
+- `agent-cost-efficiency`: Specify non-goals and report blockers rather than bypassing required checks.
+- `critical-review`: Name the exact revision and checked scope; leave required untested paths unverified.
+
 ## [0.20.4] - 2026-12-12
 
 ### Fixed
