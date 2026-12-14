@@ -18,14 +18,14 @@
     {
       "id": "agents-md-editor",
       "repository": "https://github.com/perhapsspy/agents-md-editor.git",
-      "commit": "dcbacdd551b9b5efba935094436f2e68e0ddc111",
+      "commit": "f1fadd24ff7e4084cb73df48fd5110bc9549226b",
       "license": "MIT",
       "skills": [
         {
           "id": "agents-md-editor",
           "sourcePath": "skills/agents-md-editor",
           "targetPath": "skills/agents-md-editor",
-          "integrity": "sha256:b5d9b4b6720c56b603c5536c0e317608da68a06cbd3e954b02ec61f8d9cb4abe"
+          "integrity": "sha256:070776fef4f34ece5fbea21d6f0760e6deaf66f62198718e2a8193dadb9ab23e"
         }
       ]
     },
