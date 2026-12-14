@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.21.0] - 2026-12-14
+
+- `agents-md-editor` now handles unnamed always-read instruction cleanups. Broad edits review effective scope, precedence, and related rules; narrow edits stay limited to directly related rules.
+
 ## [0.20.5] - 2026-12-13
 
 ### Fixed
@@ -455,7 +459,8 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 - v0.1 contains no MCP server, app, hook, lifecycle automation, or umbrella skill.
 
-[Unreleased]: https://github.com/perhapsspy/project-legibility/compare/v0.12.0...HEAD
+[Unreleased]: https://github.com/perhapsspy/project-legibility/compare/v0.21.0...HEAD
+[0.21.0]: https://github.com/perhapsspy/project-legibility/compare/v0.20.5...v0.21.0
 [0.12.0]: https://github.com/perhapsspy/project-legibility/compare/v0.11.1...v0.12.0
 [0.11.1]: https://github.com/perhapsspy/project-legibility/compare/v0.11.0...v0.11.1
 [0.11.0]: https://github.com/perhapsspy/project-legibility/compare/v0.10.0...v0.11.0

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "cases": [
     {
-      "id": "agents-md-editor-repository-instructions",
+      "id": "agents-md-editor-unnamed-instruction-set",
       "skill": "agents-md-editor",
-      "prompt": "Review AGENTS.md and keep its always-read repository instructions small, durable, and actionable.",
+      "prompt": "나머지 에이전트 기본 지침도 전체적으로 정비해. 한 문장만 고치지 말고 서로 어긋나는 규칙을 찾아서 정리해.",
       "expected": "select",
-      "rationale": "The request directly targets an always-read repository instruction file."
+      "rationale": "A broad cleanup of always-read agent guidance needs a scope and precedence review even without a filename."
     },
     {
       "id": "agent-cost-efficiency-long-audit",

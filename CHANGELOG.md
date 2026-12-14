@@ -4,6 +4,10 @@ Project Legibility의 사용자에게 보이는 주요 변경을 기록합니다
 
 ## [Unreleased]
 
+## [0.21.0] - 2026-12-14
+
+- `agents-md-editor`가 파일명 없는 상시 지침 정비도 맡습니다. 전체 정비에서는 발효 범위·우선순위와 관련 규칙을 검토하고, 좁은 수정은 직접 관련된 규칙에 한정합니다.
+
 ## [0.20.5] - 2026-12-13
 
 ### Fixed
@@ -455,7 +459,8 @@ Project Legibility의 사용자에게 보이는 주요 변경을 기록합니다
 
 - v0.1에는 MCP server, app, hook, lifecycle automation과 umbrella skill이 없습니다.
 
-[Unreleased]: https://github.com/perhapsspy/project-legibility/compare/v0.12.0...HEAD
+[Unreleased]: https://github.com/perhapsspy/project-legibility/compare/v0.21.0...HEAD
+[0.21.0]: https://github.com/perhapsspy/project-legibility/compare/v0.20.5...v0.21.0
 [0.12.0]: https://github.com/perhapsspy/project-legibility/compare/v0.11.1...v0.12.0
 [0.11.1]: https://github.com/perhapsspy/project-legibility/compare/v0.11.0...v0.11.1
 [0.11.0]: https://github.com/perhapsspy/project-legibility/compare/v0.10.0...v0.11.0

@@ -1,6 +1,6 @@
 ---
 name: agents-md-editor
-description: Use when creating, editing, or reviewing AGENTS.md, agents.md, CLAUDE.md, Copilot instructions, Cursor rules, or any always-read repository instruction file. Keep persistent agent instructions small, durable, non-duplicative, and action-oriented; classify content that belongs in commands, onboarding, reference docs, handoff state, enforcement, or removal instead of preserving it in always-read files.
+description: Use when creating, editing, or reviewing AGENTS.md, agents.md, CLAUDE.md, Copilot instructions, Cursor rules, or any always-read agent instructions. Also use for requests to clean up, consolidate, or overhaul a set of instructions without naming a file. Keep persistent agent instructions small, durable, non-duplicative, and action-oriented; classify content that belongs in commands, onboarding, reference docs, handoff state, enforcement, or removal instead of preserving it in always-read files.
 ---
 
 # Agents MD Editor
@@ -50,30 +50,18 @@ Use the repository's existing surfaces for non-AGENTS content. Do not invent a n
 - Keep the file short enough to scan before acting.
 - Avoid vague rules such as "write clean code", "follow best practices", or "be careful".
 
-## Duplicate Check
+## Set the Review Scope
 
-Before saving, compare proposed content against:
-
-- existing always-read instruction file content
-- README
-- docs
-- scripts
-- CI configuration
-- existing skills or rule files
-
-If the same instruction already exists elsewhere, keep only a short pointer when that pointer changes agent behavior.
+- Start with the user's intended behavior: what changes, what stays, and which projects or environments the request covers. Later explicit corrections supersede earlier versions of the same decision; findings or reviewer suggestions do not authorize changing that decision.
+- For a narrow correction, read the containing file and check only directly related rules for contradictions or duplication. Edit the affected rules together; leave unrelated wording alone.
+- For a broad cleanup, review the complete in-scope instruction set and identify which defaults, overrides, and referenced sources actually apply. Check for contradictions, repeated rules, unclear precedence, and missing behavior exposed by the user's examples. Resolve each affected rule at its owner; do not expand the change into unrelated policies or repositories.
+- Consult README, docs, scripts, CI, or skills only where they may own, duplicate, or enforce an affected rule. Keep a pointer only if it changes where the agent should look or what it should do.
 
 ## Review Before Saving
 
-Before editing an always-read instruction file, produce a short review with:
+Review the diff for what was kept, moved, removed, or resolved, and why. For a broad or corrective rewrite, check the new wording against one concrete case that should trigger the rule and one that should not. Prefer an existing validation path when available; do not add a permanent check just to validate prose.
 
-- lines to keep
-- lines to move and their destination
-- lines to remove
-- duplicate or stale content found
-- proposed diff
-
-Do not save changes until the user approves unless the user explicitly requested direct editing.
+Unless the user requested direct editing, show the findings and proposed diff without saving. If the user requested direct editing, edit within scope without an extra approval step and report the verified changes concisely.
 
 ## Final Gate
 
