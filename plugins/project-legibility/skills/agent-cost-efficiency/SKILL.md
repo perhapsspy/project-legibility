@@ -69,6 +69,9 @@ Treat phase changes as context checkpoints.
 - When a director coordinates long-running work, report the checkpoint and let the director decide whether to continue, hand off, or rotate the session. Do not unconditionally prescribe or initiate a fresh session.
 - Without a director, start fresh only when the saved surface is enough to continue and the user or owning workflow calls for it.
 
+- Reuse an OS-managed task scratch directory for repeated checks of the same source and inputs. Give each run a fresh evidence marker so an older screenshot or pass cannot certify a failed or interrupted run.
+- For shared or long-lived scratch, record the owning task, active consumers and retention reason. At close, keep representative proof and unique inputs in their proper destination. Preview candidates and holds without deleting; reclaim only owned, regenerable paths with no live consumer or reference. Resolve path aliases and symlinks and check Git worktree state and object alternates where applicable. Unknown ownership, usage, or dependencies means hold. Space thresholds warn; they do not authorize deletion.
+
 Do not store transcripts, validation matrices, or file inventories to compensate for a large conversation.
 
 ## Subagents
