@@ -31,7 +31,7 @@ Check status or a delta first. Read only the detail needed for a changed result,
 
 Before narrowing a read, compare its relevant results with the baseline on known changes and after session resumption. Keep the original scope until the same relevant items are found.
 
-Keep one owner for routine status collection, normally the current executor. Preserve independent QA and required reporting, including user-requested updates. Updates do not transfer execution ownership. Surface completion, unresolved blockers, and changes requiring a decision about scope, acceptance, authority, or risk.
+Keep one owner for each operational action and its routine status checks, normally the current executor. When a worker already owns the action, coordinate from their outcome and next decision instead of doing the same work alongside them. Preserve independent QA and required reporting, including user-requested updates. Updates do not transfer execution ownership. Surface completion, unresolved blockers, and changes requiring a decision about scope, acceptance, authority, or risk.
 
 ## Comparing Work Cost
 
@@ -45,6 +45,7 @@ Prevent excess output before it enters the main context; do not rely on summariz
 - Set a finite return budget before execution. Use the tool's output limit when available; for token-based limits, start at or below 2,000 tokens unless named evidence requires more. Otherwise bound lines, bytes, or fields at the source. Do not wait for a single large-output threshold.
 - Filter, aggregate, or select at the source. For tests and builds, return the exit status, first actionable failure, and command before requesting more detail.
 - When full output is useful for later inspection, write it to a task-local or temporary artifact and return only its path, size, compact summary, and first actionable failure. Inspect bounded slices from the artifact as needed.
+- For visual checks, keep the full artifact intact and start with one representative frame or crop per unresolved visual criterion, at the scale needed to judge it. Include surrounding layout when it affects the decision. Widen only when the visible evidence is insufficient; preserve required coverage and final delivery quality.
 - Do not create an artifact for disposable output that can be reduced at the source.
 
 ## Summary-First Reads
