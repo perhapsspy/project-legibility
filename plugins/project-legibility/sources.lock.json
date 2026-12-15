@@ -78,6 +78,20 @@
       ]
     },
     {
+      "id": "project-supervision",
+      "repository": "https://github.com/perhapsspy/project-supervision.git",
+      "commit": "fd4acbb3f3ff7754e82a9c9aa6e33cb6602648ed",
+      "license": "MIT",
+      "skills": [
+        {
+          "id": "project-supervision",
+          "sourcePath": "skills/project-supervision",
+          "targetPath": "skills/project-supervision",
+          "integrity": "sha256:e3b31ed6d3f5c39ed0f8460b56da41e674ae0457e2387a4d755122f1bc9ac4b9"
+        }
+      ]
+    },
+    {
       "id": "purpose-first-design",
       "repository": "https://github.com/perhapsspy/purpose-first-design.git",
       "commit": "6fe694f3e446d07070e21eadeec528021603d239",

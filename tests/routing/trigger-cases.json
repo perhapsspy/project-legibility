@@ -44,6 +44,20 @@
       "rationale": "The request is specifically an adoption migration from scattered context."
     },
     {
+      "id": "project-supervision-release",
+      "skill": "project-supervision",
+      "prompt": "Use $project-legibility:project-supervision to supervise the build, visual review and documentation tasks on the existing release board.",
+      "expected": "select",
+      "rationale": "The user explicitly assigns oversight of multiple outcomes."
+    },
+    {
+      "id": "project-supervision-shared-resource",
+      "skill": "project-supervision",
+      "prompt": "$project-legibility:project-supervision 프로젝트 감독을 맡아 여러 작업을 끝까지 조율해 줘. 검증 장비가 비는 대로 검수를 재개하고 독립된 문서 작업도 챙겨 줘.",
+      "expected": "select",
+      "rationale": "The request explicitly assigns multi-task supervision and requires a dependency decision."
+    },
+    {
       "id": "purpose-first-design-reuse-decision",
       "skill": "purpose-first-design",
       "prompt": "Before coding, decide whether reusing the existing admin workflow fits the new end-user purpose and constraints.",

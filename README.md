@@ -104,6 +104,7 @@ Codex에서는 `$project-legibility:critical-review 이 코드가 원래 요구�
 
 ### 필요할 때 쓰는 운영·도입 보조
 
+- [`project-supervision`](https://github.com/perhapsspy/project-supervision) — 개발본에서 여러 작업의 감독을 명시적으로 맡길 때 기존 보드에서 담당자와 의존성, 착수·완료 근거와 재개 조건을 조율합니다. Codex에서 `$project-legibility:project-supervision`으로 호출합니다.
 - [`agent-cost-efficiency`](https://github.com/perhapsspy/agent-cost-efficiency): 필요한 검증과 결과 품질을 유지하며 읽기·출력·실행·관측·위임의 불필요한 비용을 줄입니다.
 - [`project-context-migration`](https://github.com/perhapsspy/project-context): 작업 맥락이 흩어진 기존 저장소를 검토해 필요한 자료만 `project-context` 구조에 정착시킵니다.
 
