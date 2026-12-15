@@ -44,22 +44,22 @@
       "rationale": "New task creation is not a migration from existing context."
     },
     {
-      "id": "project-supervision-single",
-      "skill": "project-supervision",
+      "id": "director-single",
+      "skill": "director",
       "prompt": "Implement an exporter in three steps and test it.",
       "expected": "do-not-select",
       "rationale": "Several steps implement one outcome without a supervision assignment."
     },
     {
-      "id": "project-supervision-status",
-      "skill": "project-supervision",
+      "id": "director-status",
+      "skill": "director",
       "prompt": "두 이슈의 현재 상태만 요약해 줘.",
       "expected": "do-not-select",
       "rationale": "A status question does not assign ongoing responsibility."
     },
     {
-      "id": "project-supervision-parallel",
-      "skill": "project-supervision",
+      "id": "director-parallel",
+      "skill": "director",
       "prompt": "Run the two independent checks in parallel.",
       "expected": "do-not-select",
       "rationale": "Parallel execution does not request supervision."

@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.0] - 2026-12-15
+
+- Added `director` for explicit supervision of multiple tasks. Invoke `$project-legibility:director` to coordinate owners, dependencies, evidence of progress and resume conditions on one board. Single implementations and status requests remain outside its scope.
+
 ## [0.21.1] - 2026-12-15
 
 - `agent-cost-efficiency` now scopes large or repeated temporary outputs to a foreground job. The new `with_scratch.py` preserves the working directory. Tools that write to fixed relative paths need separate output routing.
