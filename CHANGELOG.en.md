@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.21.1] - 2026-12-15
+
+- `agent-cost-efficiency` now scopes large or repeated temporary outputs to a foreground job. The new `with_scratch.py` preserves the working directory. Tools that write to fixed relative paths need separate output routing.
+
 ## [0.21.0] - 2026-12-14
 
 - `agents-md-editor` now handles unnamed always-read instruction cleanups. Broad edits review effective scope, precedence, and related rules; narrow edits stay limited to directly related rules.

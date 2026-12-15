@@ -44,7 +44,7 @@ Prevent excess output before it enters the main context; do not rely on summariz
 - For any unpredictable or batch command, name the required return shape first: status, count, paths, selected fields, or first actionable failure.
 - Set a finite return budget before execution. Use the tool's output limit when available; for token-based limits, start at or below 2,000 tokens unless named evidence requires more. Otherwise bound lines, bytes, or fields at the source. Do not wait for a single large-output threshold.
 - Filter, aggregate, or select at the source. For tests and builds, return the exit status, first actionable failure, and command before requesting more detail.
-- When full output is useful for later inspection, write it to a task-local or temporary artifact and return only its path, size, compact summary, and first actionable failure. Inspect bounded slices from the artifact as needed.
+- When full output is useful for later inspection, save it as described in Temporary Output and return only its path, size, compact summary, and first actionable failure. Inspect bounded slices from the artifact as needed.
 - For visual checks, keep the full artifact intact and start with one representative frame or crop per unresolved visual criterion, at the scale needed to judge it. Include surrounding layout when it affects the decision. Widen only when the visible evidence is insufficient; preserve required coverage and final delivery quality.
 - Do not create an artifact for disposable output that can be reduced at the source.
 
@@ -69,10 +69,14 @@ Treat phase changes as context checkpoints.
 - When a director coordinates long-running work, report the checkpoint and let the director decide whether to continue, hand off, or rotate the session. Do not unconditionally prescribe or initiate a fresh session.
 - Without a director, start fresh only when the saved surface is enough to continue and the user or owning workflow calls for it.
 
-- Reuse OS-managed scratch for repeated checks of the same source and inputs. Keep only final outputs and resume essentials at their proper destinations. For a bounded foreground command, keep the intended working directory and run `python3 <skill-path>/scripts/with_scratch.py -- <command>`. Its scratch ends with that command, including nonzero exit. On POSIX, a delivered SIGTERM stops the direct foreground child before cleanup. Forced process kills can leave residue; use the same scoped hold/recheck process, not a broad sweep. Do not use it for shared data, background children, or files needed after exit. Give each run a fresh evidence marker.
-- For shared or long-lived scratch, record the owning task, active consumers, retention reason, and when to recheck; OS temp placement alone is not a cleanup guarantee. At close, keep representative proof and unique inputs in their proper destination. Preview candidates and holds without deleting; reclaim only owned, regenerable paths with no live consumer or reference. Resolve path aliases and symlinks and check Git worktree state and object alternates where applicable. Unknown ownership, usage, or dependencies means hold. Space thresholds warn; they do not authorize deletion.
-
 Do not store transcripts, validation matrices, or file inventories to compensate for a large conversation.
+
+## Temporary Output
+
+- For large or repeated temporary outputs, wrap the whole foreground job with `python3 <skill-path>/scripts/with_scratch.py -- <command>`. Reuse scratch for checks of the same inputs within that job, marking fresh evidence each time. Read `CODEX_TASK_TMP` inside the child and explicitly direct tool output there. Before exit, preserve only delivery or resume essentials at their intended destinations.
+- Keep the working directory by default. Fixed relative outputs escape scratch. Redirect them through the existing runner or change only that command's working directory to scratch when behavior is equivalent. Otherwise reserve unused output paths and arrange cleanup before starting so only this run’s new files are reclaimed at exit.
+- Scratch is reclaimed on success and nonzero exit. On POSIX, SIGTERM stops only the direct child before cleanup. Keep shared data and background work outside the wrapper. Forced kills can leave residue for the scoped checks below. Do not schedule extra cleanup or sweep temporary directories.
+- For shared or long-lived scratch, record the owning task, active consumers, retention reason, and when to recheck; OS temp placement alone is not a cleanup guarantee. At close, keep representative proof and unique inputs in their proper destination. Preview candidates and holds without deleting; reclaim only owned, regenerable paths with no live consumer or reference. Resolve path aliases and symlinks and check Git worktree state and object alternates where applicable. Unknown ownership, usage, or dependencies means hold. Space thresholds warn; they do not authorize deletion.
 
 ## Subagents
 
