@@ -2,6 +2,7 @@
 """Scope temporary paths to one foreground command, not to an entire session."""
 
 import os
+import signal
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -22,7 +23,14 @@ def main(argv):
         return result.returncode if result.returncode >= 0 else 128 - result.returncode
 
 
+def stop_on_term(signum, _frame):
+    # Let subprocess.run stop its direct child and unwind the scratch scope.
+    raise SystemExit(128 + signum)
+
+
 if __name__ == "__main__":
+    if os.name == "posix":
+        signal.signal(signal.SIGTERM, stop_on_term)
     try:
         sys.exit(main(sys.argv[1:]))
     except KeyboardInterrupt:
