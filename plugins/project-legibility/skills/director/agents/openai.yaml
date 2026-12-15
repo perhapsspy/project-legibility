@@ -1,6 +1,0 @@
-interface:
-  display_name: "director"
-  short_description: "Supervise multiple tasks using evidence from one board"
-  default_prompt: "Use $director to supervise these tasks through completion on the existing board."
-policy:
-  allow_implicit_invocation: false

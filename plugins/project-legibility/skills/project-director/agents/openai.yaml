@@ -1,0 +1,6 @@
+interface:
+  display_name: "project-director"
+  short_description: "Supervise multiple tasks using evidence from one board"
+  default_prompt: "Use $project-director to supervise these tasks through completion on the existing board."
+policy:
+  allow_implicit_invocation: false

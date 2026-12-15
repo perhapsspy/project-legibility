@@ -44,16 +44,16 @@
       "rationale": "The request is specifically an adoption migration from scattered context."
     },
     {
-      "id": "director-release",
-      "skill": "director",
-      "prompt": "Use $project-legibility:director to supervise the build, visual review and documentation tasks on the existing release board.",
+      "id": "project-director-release",
+      "skill": "project-director",
+      "prompt": "Use $project-legibility:project-director to supervise the build, visual review and documentation tasks on the existing release board.",
       "expected": "select",
       "rationale": "The user explicitly assigns oversight of multiple outcomes."
     },
     {
-      "id": "director-shared-resource",
-      "skill": "director",
-      "prompt": "$project-legibility:director 프로젝트 감독을 맡아 여러 작업을 끝까지 조율해 줘. 검증 장비가 비는 대로 검수를 재개하고 독립된 문서 작업도 챙겨 줘.",
+      "id": "project-director-shared-resource",
+      "skill": "project-director",
+      "prompt": "$project-legibility:project-director 프로젝트 감독을 맡아 여러 작업을 끝까지 조율해 줘. 검증 장비가 비는 대로 검수를 재개하고 독립된 문서 작업도 챙겨 줘.",
       "expected": "select",
       "rationale": "The request explicitly assigns multi-task supervision and requires a dependency decision."
     },

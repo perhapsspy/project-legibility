@@ -4,6 +4,10 @@ Project Legibility의 사용자에게 보이는 주요 변경을 기록합니다
 
 ## [Unreleased]
 
+## [0.22.1] - 2026-12-15
+
+- 감독 스킬의 공개 이름을 `director`에서 `project-director`로 변경했습니다. `$project-legibility:project-director`로 호출합니다. 적용 범위는 그대로입니다.
+
 ## [0.22.0] - 2026-12-15
 
 - 여러 작업을 명시적으로 감독하는 `director`를 추가했습니다. `$project-legibility:director`로 호출하면 기존 보드에서 담당과 의존성, 실제 착수·완료 근거와 재개 조건을 조율합니다. 단일 구현과 현황 조회에는 적용하지 않습니다.

@@ -80,14 +80,14 @@
     {
       "id": "project-supervision",
       "repository": "https://github.com/perhapsspy/project-supervision.git",
-      "commit": "1bb5e72514fea4142fcd07726c45e09b76b17328",
+      "commit": "beddcfea8efb8f7056429fc606d3d5632194b342",
       "license": "MIT",
       "skills": [
         {
-          "id": "director",
-          "sourcePath": "skills/director",
-          "targetPath": "skills/director",
-          "integrity": "sha256:2cfe8d3e2f2fbe3fe90eee461c329045185820272538eda136796b36865b9471"
+          "id": "project-director",
+          "sourcePath": "skills/project-director",
+          "targetPath": "skills/project-director",
+          "integrity": "sha256:86e1ed82d7a56c7933b6a73309ed923d66fe2caec1363a5b431a8d8923935e07"
         }
       ]
     },

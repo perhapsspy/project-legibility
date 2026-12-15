@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.1] - 2026-12-15
+
+- Renamed `director` to `project-director`. Invoke it with `$project-legibility:project-director`. The scope and explicit invocation requirement are unchanged.
+
 ## [0.22.0] - 2026-12-15
 
 - Added `director` for explicit supervision of multiple tasks. Invoke `$project-legibility:director` to coordinate owners, dependencies, evidence of progress and resume conditions on one board. Single implementations and status requests remain outside its scope.
