@@ -78,8 +78,8 @@
       ]
     },
     {
-      "id": "project-supervision",
-      "repository": "https://github.com/perhapsspy/project-supervision.git",
+      "id": "project-director",
+      "repository": "https://github.com/perhapsspy/project-director.git",
       "commit": "beddcfea8efb8f7056429fc606d3d5632194b342",
       "license": "MIT",
       "skills": [

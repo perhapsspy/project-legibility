@@ -4,6 +4,10 @@ Project Legibility의 사용자에게 보이는 주요 변경을 기록합니다
 
 ## [Unreleased]
 
+## [0.22.2] - 2026-12-15
+
+- `project-director`의 정본 저장소 주소를 [perhapsspy/project-director](https://github.com/perhapsspy/project-director)로 통일했습니다. 스킬 내용과 호출명은 그대로입니다.
+
 ## [0.22.1] - 2026-12-15
 
 - 감독 스킬의 공개 이름을 `director`에서 `project-director`로 변경했습니다. `$project-legibility:project-director`로 호출합니다. 적용 범위는 그대로입니다.

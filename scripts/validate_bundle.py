@@ -49,7 +49,7 @@ EXPECTED_SOURCE_SKILLS = {
     "critical-review": ("critical-review",),
     "interactive-state-flow": ("interactive-state-flow",),
     "project-context": ("project-context", "project-context-migration"),
-    "project-supervision": ("project-director",),
+    "project-director": ("project-director",),
     "purpose-first-design": ("purpose-first-design",),
     "source-owner-audit": ("source-owner-audit",),
     "structure-first": ("structure-first",),

@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.2] - 2026-12-15
+
+- Updated the canonical repository for `project-director` to [perhapsspy/project-director](https://github.com/perhapsspy/project-director). Skill content and invocation are unchanged.
+
 ## [0.22.1] - 2026-12-15
 
 - Renamed `director` to `project-director`. Invoke it with `$project-legibility:project-director`. The scope and explicit invocation requirement are unchanged.
