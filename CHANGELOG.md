@@ -4,6 +4,10 @@ Project Legibility의 사용자에게 보이는 주요 변경을 기록합니다
 
 ## [Unreleased]
 
+## [0.22.3] - 2026-12-16
+
+- 여러 작업이 실행 조건을 공유할 때 `structure-first`가 전제 하나만 바꿔 독립된 작업까지 막히는지 확인합니다.
+
 ## [0.22.2] - 2026-12-15
 
 - `project-director`의 정본 저장소 주소를 [perhapsspy/project-director](https://github.com/perhapsspy/project-director)로 통일했습니다. 스킬 내용과 호출명은 그대로입니다.

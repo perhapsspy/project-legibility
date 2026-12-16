@@ -122,14 +122,14 @@
     {
       "id": "structure-first",
       "repository": "https://github.com/perhapsspy/structure-first.git",
-      "commit": "ff9314c08f4b96f58969dddf1c0646195dd6936a",
+      "commit": "3ea3701fa43c32cb671e16cdf0e1bae9340b55a9",
       "license": "MIT",
       "skills": [
         {
           "id": "structure-first",
           "sourcePath": "skills/structure-first",
           "targetPath": "skills/structure-first",
-          "integrity": "sha256:71a70c4abef51d65ccfea0c0142ad093ab5830211dd772d9075ba6250b3329a0"
+          "integrity": "sha256:09e871fff19f04a8ccf3994fae0c09d964b1c414b9e1f3c2801236d304739432"
         }
       ]
     },

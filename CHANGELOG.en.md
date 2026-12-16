@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.3] - 2026-12-16
+
+- When operations share a guard, `structure-first` varies one prerequisite to check whether the guard also blocks independent work.
+
 ## [0.22.2] - 2026-12-15
 
 - Updated the canonical repository for `project-director` to [perhapsspy/project-director](https://github.com/perhapsspy/project-director). Skill content and invocation are unchanged.

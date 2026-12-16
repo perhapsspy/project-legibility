@@ -15,6 +15,6 @@ All listed sources use the MIT License; the license text is included in `LICENSE
 | [project-director](https://github.com/perhapsspy/project-director) | [`beddcfea8efb`](https://github.com/perhapsspy/project-director/commit/beddcfea8efb8f7056429fc606d3d5632194b342) | `project-director` | MIT |
 | [purpose-first-design](https://github.com/perhapsspy/purpose-first-design) | [`6fe694f3e446`](https://github.com/perhapsspy/purpose-first-design/commit/6fe694f3e446d07070e21eadeec528021603d239) | `purpose-first-design` | MIT |
 | [source-owner-audit](https://github.com/perhapsspy/source-owner-audit) | [`b0ae93ecac99`](https://github.com/perhapsspy/source-owner-audit/commit/b0ae93ecac997876cb9b0477b42f1f14f261e3ae) | `source-owner-audit` | MIT |
-| [structure-first](https://github.com/perhapsspy/structure-first) | [`ff9314c08f4b`](https://github.com/perhapsspy/structure-first/commit/ff9314c08f4b96f58969dddf1c0646195dd6936a) | `structure-first` | MIT |
+| [structure-first](https://github.com/perhapsspy/structure-first) | [`3ea3701fa43c`](https://github.com/perhapsspy/structure-first/commit/3ea3701fa43c32cb671e16cdf0e1bae9340b55a9) | `structure-first` | MIT |
 | [test-design](https://github.com/perhapsspy/test-design) | [`d830988a01e2`](https://github.com/perhapsspy/test-design/commit/d830988a01e27c38fff859a9bd8c3a0372f5e093) | `test-design` | MIT |
 | [tighten-docs](https://github.com/perhapsspy/tighten-docs) | [`11736895d2ac`](https://github.com/perhapsspy/tighten-docs/commit/11736895d2ac4bc68b42ef81f752f2241e0968b5) | `tighten-docs` | MIT |
