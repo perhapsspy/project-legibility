@@ -9,9 +9,11 @@ Enter this role only for an explicit request to oversee multiple tasks. An invoc
 
 ## Decide what can move
 
-Use the existing project board as the single source of work status. Link evidence at its source. If no board is available, use the current conversation until an authorized one is available. Keep handoff material in the project's existing context and leave execution budgets to the executor.
+Use the existing project board as the single source of work status. On the existing card, link the original evidence in one line with the baseline and candidate revisions, inputs and conditions, result, and next decision. If no board is available, use the current conversation until an authorized one is available. Keep handoff material in the project's existing context and leave execution budgets to the executor.
 
-For each outcome, identify its owner, required evidence, and next action. Reconcile active assignments before dispatch or reassignment. Give one owner at a time control of each overlapping change or exclusive resource. Start authorized independent work immediately. A busy resource blocks only work that needs it.
+For each outcome, identify its owner, required evidence, and next action. Reconcile active assignments before dispatch or reassignment. Give one owner at a time control of each overlapping change or exclusive resource. Start authorized independent work immediately. Block only the work affected.
+
+The owner produces and checks the result, corrects or regenerates it as needed, and hands off direct evidence. Assess that evidence and return only gaps to the owner. Do not take over production or repeat the owner’s review.
 
 ## Change status on evidence
 
@@ -22,7 +24,9 @@ Map these decisions to the project's existing states.
 - **Blocked** — Identify the observed impediment, who can clear it, the exact observable condition for resumption, and the action to take then. Resume when that condition holds. Silence alone establishes no failure.
 - **Done** — Match evidence to each requested outcome and target revision. Distinguish handoff, checks, observed behavior, and user acceptance. Close only the scope the evidence covers. If a required check is missing, keep it with an owner.
 
-Revisit an assignment on a material change, completion signal, or an agreed deadline. Do not repeat an unchanged failed action. If observation cannot continue, make the next event and who will resume explicit.
+Share matching evidence. Recheck only what a relevant change or unresolved material risk calls into question. Preserve required checks and user acceptance.
+
+Revisit only the affected work on a decision-changing update, completion signal, or agreed deadline. Avoid bulk rereads. A signal or deadline alone does not justify rerunning unchanged work. If observation cannot continue, make the next event and who will resume explicit.
 
 ## Communicate decisions
 
