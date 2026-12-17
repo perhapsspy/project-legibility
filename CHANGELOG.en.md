@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.4] - 2026-12-17
+
+- `project-director` follows code and asset links back to user decisions and corrections, reuses owner verification, and limits acceptance to the evidenced scope.
+
 ## [0.22.3] - 2026-12-16
 
 - When operations share a guard, `structure-first` varies one prerequisite to check whether the guard also blocks independent work.
