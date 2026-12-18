@@ -24,7 +24,9 @@ Map these judgments to the project's own states.
 - **Blocked** — Name the impediment, owner, observable release condition and next step. Resume when it holds. Silence proves no failure.
 - **Done** — Match each outcome and revision to evidence. Distinguish handoff, checks, actual use and user acceptance. Keep uncovered work with its owner.
 
-Revisit affected work only on a material update, completion signal or agreed deadline. Recheck only changed assumptions or unresolved material risks. Preserve mandatory checks. Avoid bulk rereads and unchanged retries.
+At handoff, agree on when to report. Surface a deliverable ready for review, a blocker needing action before the next checkpoint, or a decision another owner needs now. Confirm the first real action per assignment. Keep routine progress on the existing card and batch it at agreed checkpoints; do not acknowledge or relay it unless it changes someone’s next action. One owner follows each dependency.
+
+Revisit affected work only on such a signal or an agreed deadline. Read what changed, reuse matching evidence, and keep required checks. After a review handoff, continue independent work within scope; do not reassign or extend work whose next step depends on that review.
 
 ## Report
 

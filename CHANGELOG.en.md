@@ -4,6 +4,11 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.5] - 2026-12-18
+
+- `project-director` batches routine progress and surfaces review-ready results, actionable blockers, and timely decisions.
+- `agent-cost-efficiency` bounds costly work rounds using an outcome, closing evidence, and a budget on the existing task card.
+
 ## [0.22.4] - 2026-12-17
 
 - `project-director` follows code and asset links back to user decisions and corrections, reuses owner verification, and limits acceptance to the evidenced scope.
