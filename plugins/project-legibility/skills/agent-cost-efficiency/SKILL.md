@@ -66,6 +66,8 @@ Treat phase changes as context checkpoints.
 
 - Before implementation or repo/task switches, preserve the conclusion, next decision, nearest next step, and smallest useful boundary.
 - In repos using `project-context`, prefer `BRIEF.md` for compact current state and logs for evidence.
+- For a costly work round, use the existing task card or brief to name one outcome, the evidence that would close it, and a bound on time, retries, or spend. Verify user-facing results on the candidate's actual use path; reuse evidence when revision and conditions match.
+- End the round when the outcome is verified, no next check can change the decision, or the bound is reached. If incomplete, leave the gap and next action on the same card; do not waive required checks or reopen just to report.
 - When a director coordinates long-running work, report the checkpoint and let the director decide whether to continue, hand off, or rotate the session. Do not unconditionally prescribe or initiate a fresh session.
 - Without a director, start fresh only when the saved surface is enough to continue and the user or owning workflow calls for it.
 
