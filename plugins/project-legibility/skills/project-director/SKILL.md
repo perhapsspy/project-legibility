@@ -26,7 +26,7 @@ Map these judgments to the project's own states.
 
 At handoff, agree on when to report. Surface a deliverable ready for review, a blocker needing action before the next checkpoint, or a decision another owner needs now. Confirm the first real action per assignment. Keep routine progress on the existing card and batch it at agreed checkpoints; do not acknowledge or relay it unless it changes someone’s next action. One owner follows each dependency.
 
-Revisit affected work only on such a signal or an agreed deadline. Read what changed, reuse matching evidence, and keep required checks. After a review handoff, continue independent work within scope; do not reassign or extend work whose next step depends on that review.
+Revisit affected work on a meaningful signal or at the agreed checkpoint. Observe the first real action and verify completion; between them, use the owner’s findings. For work you run yourself, wait for completion or the established decision point. Read interim output only when new evidence could change an action now. Read what changed, reuse matching evidence, and keep required checks. After a review handoff, continue independent work within scope; do not reassign or extend work whose next step depends on that review.
 
 ## Report
 

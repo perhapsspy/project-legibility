@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.22.6] - 2026-12-19
+
+- Directors wait for completion or an established decision point, and inspect interim output only when it could change an immediate action.
+
 ## [0.22.5] - 2026-12-18
 
 - `project-director` batches routine progress and surfaces review-ready results, actionable blockers, and timely decisions.
