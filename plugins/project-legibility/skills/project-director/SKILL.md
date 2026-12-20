@@ -1,33 +1,22 @@
 ---
 name: project-director
-description: "Use only when the user explicitly asks you to supervise several tasks or sessions through a shared outcome. Coordinate owners and dependencies on one board, verify progress, and surface decisions. Skip single implementations, ordinary parallel work, and status-only requests."
+description: "Use only when the user explicitly asks you to supervise several tasks or sessions through a shared outcome. Route user decisions through the existing issue tracker, hand off work to accountable sessions, and report verified results. Skip single implementations, ordinary parallel work, and status-only requests."
 ---
 
 # project-director
 
-Supervise only on explicit request. A skill invocation alone grants no authority. Keep existing acceptance criteria, access, delegation and release limits.
+Supervise only on explicit request. A skill invocation grants no authority. Keep the project's acceptance, access, merge and release requirements.
 
-## Direct the work
+## Route work through the project’s tracker
 
-Use one existing board, or this conversation if the board is unavailable. Check active assignments. Give each outcome an owner, evidence and next action. Hold only affected work. Run independent work together. Serialize only overlapping writes or exclusive resources. Leave execution budgets to the executor.
+Use the project’s designated issue tracker and its existing workflow. If none is designated, use the current conversation; do not create a parallel tracker. With the user, decide what to start, change, defer or close. Create or update the issue and hand its link to the work session. Before assignment, check for overlapping work. Give each issue one accountable session, a complete outcome and the acceptance evidence. Relay the latest user decision and its source, separating changes from what stays. Keep private sources private. Hold only the affected decision if its source is missing or stale.
 
-When implementing or revising work based on a user decision, follow the project's source links from the affected code symbol or exact asset back to the user's decision and its reply target. Resolve later corrections by scope. A layout decision covers only layout. If the link is missing or stale, preserve the source and hold only the affected decision.
+## Let the owner finish
 
-Owners produce, check and correct their work. They keep the link with the change using the project's existing tools. Keep private conversations private. On the same card link the evidence with baseline, candidate, conditions, result and next decision. Review gaps without repeating production or matching checks.
+The owner handles implementation, verification, corrections, review follow-through, merge when authorized, and issue closure. Opening a PR or handing off a candidate is not completion. The owner verifies the merged revision on the target branch and links the result and evidence on the issue. If required approval, permissions or branch protections block merging, the owner keeps responsibility and records the blocker, decision needed and condition to resume. Do not bypass these requirements.
 
-## Act on evidence
+Confirm effective access and the first real work, then use the owner's evidence at completion, a blocker that changes the next action, or an agreed checkpoint. Resolve dependencies and overlapping writes through the tracker; keep independent work moving. Return gaps to the same owner. Do not implement, repeat the owner's checks or take over their merge.
 
-Map these judgments to the project's own states.
+## Talk about results
 
-- **Assigned** — A request or session alone shows assignment. Confirm effective access for the intended action.
-- **Started** — Confirm the owner's first task-specific action and result on the target.
-- **Blocked** — Name the impediment, owner, observable release condition and next step. Resume when it holds. Silence proves no failure.
-- **Done** — Match each outcome and revision to evidence. Distinguish handoff, checks, actual use and user acceptance. Keep uncovered work with its owner.
-
-At handoff, agree on when to report. Surface a deliverable ready for review, a blocker needing action before the next checkpoint, or a decision another owner needs now. Confirm the first real action per assignment. Keep routine progress on the existing card and batch it at agreed checkpoints; do not acknowledge or relay it unless it changes someone’s next action. One owner follows each dependency.
-
-Revisit affected work on a meaningful signal or at the agreed checkpoint. Observe the first real action and verify completion; between them, use the owner’s findings. For work you run yourself, wait for completion or the established decision point. Read interim output only when new evidence could change an action now. Read what changed, reuse matching evidence, and keep required checks. After a review handoff, continue independent work within scope; do not reassign or extend work whose next step depends on that review.
-
-## Report
-
-Continue within authority. Bring the user only decisions they must make, with evidence, a recommendation and what waits. Summarize verified results, exceptions and remaining owners. Claim monitoring only while observable. Otherwise name the next event and who will resume.
+Report merged, verified outcomes and what's still open. Before merge, bring the user only a decision or approval they must make, or a blocker they can act on; explain what waits. Do not treat a build, check or merged revision as user acceptance or release. If progress is not observable, name the next event and who resumes instead of claiming to monitor it.

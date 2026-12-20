@@ -80,14 +80,14 @@
     {
       "id": "project-director",
       "repository": "https://github.com/perhapsspy/project-director.git",
-      "commit": "5fe326c9fd53d2a669e99beed6e652b5bab4633e",
+      "commit": "0abd0799e43f9f752e52829c4b6bb6ee705ce24b",
       "license": "MIT",
       "skills": [
         {
           "id": "project-director",
           "sourcePath": "skills/project-director",
           "targetPath": "skills/project-director",
-          "integrity": "sha256:12958d1fd674d5d73a8ea80cbfeedb8e7e71230d0a2a6cdcedac42cabb35cb1d"
+          "integrity": "sha256:c52e15e9217377bf8347ac7d1762b5791acc54fc8d8d7f8314569e24c8fa4188"
         }
       ]
     },
