@@ -17,7 +17,7 @@ Check overlap and shared files or resources. Give one accountable session the is
 
 The owner implements, verifies, fixes, responds to review, merges when authorized, confirms the target revision, records evidence and closes the issue. If blocked, the same owner records what is blocked, the decision needed and the condition to resume. A PR or candidate is not completion. Preserve project acceptance, access, merge and release requirements.
 
-Before ending the turn, establish who will receive the outcome and act on it. The owner records completion, an actionable blocker or a decision request on the existing issue. Prefer a proven notification. Otherwise use the existing checkpoint to read changed assigned issues; check silent work only at its agreed next check time. Record the checker and next check in the existing issue or schedule. If neither route exists, state the manual handoff and do not claim monitoring. End the turn without polling.
+Before ending the turn, establish who will receive the outcome and act on it. The owner records completion, an actionable blocker or a decision request on the existing issue. Prefer a proven notification. Otherwise use the existing checkpoint to read changed assigned issues; check silent work only at its agreed next check time. Record the checker and next check in the existing issue or schedule. If neither route exists, state the manual handoff and do not claim monitoring. An empty wait or timeout ends the turn once the handoff is recorded. Do not wait again or fetch status in that turn. Resume from a result notification or an agreed check time.
 
 ## Act on decisions and outcomes
 

@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.4] - 2026-12-20
+
+- Directors end the turn after an empty wait and resume on an outcome notification or agreed checkpoint.
+
 ## [0.23.3] - 2026-12-20
 
 - Clarifies director assignment, resumption, and reporting; silent assigned issues are checked only at their agreed checkpoints.
