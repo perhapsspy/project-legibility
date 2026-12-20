@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.1] - 2026-12-20
+
+- Directors end their turn after confirming handoff and resume only on completion, an actionable blocker, or a user decision.
+
 ## [0.23.0] - 2026-12-20
 
 - Directors route user decisions and assignments through the project’s existing issue tracker and report verified merged outcomes. Work sessions own implementation, verification, review follow-through, and authorized merges.

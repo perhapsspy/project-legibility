@@ -15,7 +15,7 @@ Use the project’s designated issue tracker and its existing workflow. If none 
 
 The owner handles implementation, verification, corrections, review follow-through, merge when authorized, and issue closure. Opening a PR or handing off a candidate is not completion. The owner verifies the merged revision on the target branch and links the result and evidence on the issue. If required approval, permissions or branch protections block merging, the owner keeps responsibility and records the blocker, decision needed and condition to resume. Do not bypass these requirements.
 
-Confirm effective access and the first real work, then use the owner's evidence at completion, a blocker that changes the next action, or an agreed checkpoint. Resolve dependencies and overlapping writes through the tracker; keep independent work moving. Return gaps to the same owner. Do not implement, repeat the owner's checks or take over their merge.
+Confirm effective access and the first real action, then end the turn if no other issue needs your input. Do not poll or stay in a wait loop. Resume on verified completion, a blocker that changes the next action, or a user decision. If notifications are unreliable, use the existing agreed checkpoint and read only changed issues. Resolve dependencies and overlapping writes through the tracker; keep independent work moving. Return gaps to the same owner. Do not implement, repeat the owner's checks or take over their merge.
 
 ## Talk about results
 
