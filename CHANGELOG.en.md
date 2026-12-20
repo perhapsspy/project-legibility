@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.3] - 2026-12-20
+
+- Clarifies director assignment, resumption, and reporting; silent assigned issues are checked only at their agreed checkpoints.
+
 ## [0.23.2] - 2026-12-20
 
 - Before ending a handoff turn, directors confirm a verified completion notification or an assigned-issue checkpoint with a named checker.
