@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.2] - 2026-12-20
+
+- Before ending a handoff turn, directors confirm a verified completion notification or an assigned-issue checkpoint with a named checker.
+
 ## [0.23.1] - 2026-12-20
 
 - Directors end their turn after confirming handoff and resume only on completion, an actionable blocker, or a user decision.
