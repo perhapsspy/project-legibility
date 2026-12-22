@@ -4,6 +4,8 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.5] - 2026-12-22
+
 - Directors reuse matching owner evidence while preserving required independent review and user acceptance.
 - Prefer equivalent bounded APIs, queries or scripts for repeated data checks and avoid duplicate artifact inspection.
 
