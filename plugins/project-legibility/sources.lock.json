@@ -4,14 +4,14 @@
     {
       "id": "agent-cost-efficiency",
       "repository": "https://github.com/perhapsspy/agent-cost-efficiency.git",
-      "commit": "4a57384ace4b837dfb45e3f0a1e8e74d6f5f1c4d",
+      "commit": "2a4b14e12b3c3d514197aab72e2b1da79965635c",
       "license": "MIT",
       "skills": [
         {
           "id": "agent-cost-efficiency",
           "sourcePath": "skills/agent-cost-efficiency",
           "targetPath": "skills/agent-cost-efficiency",
-          "integrity": "sha256:efe6e7374d061a8ed479f9e24a6a37d34d4411174bc1cca0751158fd0cb8f7fb"
+          "integrity": "sha256:96e874a69cdf7b637fa75ff081add867db34bc9ff8fc9c159c5f7b724a1b4d3f"
         }
       ]
     },
@@ -80,14 +80,14 @@
     {
       "id": "project-director",
       "repository": "https://github.com/perhapsspy/project-director.git",
-      "commit": "ba1a2e2816c706a3acf79357915a1eb1ce66dd5c",
+      "commit": "011e048811ce577cae510c82cde80a0f757e3e8c",
       "license": "MIT",
       "skills": [
         {
           "id": "project-director",
           "sourcePath": "skills/project-director",
           "targetPath": "skills/project-director",
-          "integrity": "sha256:b4d9526a81a877b5c2c1cee13bfce19a20b20e3a79bb760d0d253a5d2cbbb843"
+          "integrity": "sha256:3f8245c7f440cafe8e7c603beab60ab1a192754826d4b7374d94f000a1f8ea56"
         }
       ]
     },

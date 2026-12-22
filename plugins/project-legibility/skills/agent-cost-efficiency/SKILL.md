@@ -27,7 +27,7 @@ Skip the ritual for small edits, direct answers, and simple commands.
 
 Use prior results to choose the next bounded execution or observation, grounded in a relevant condition change or a concrete reason to repeat unchanged. Normal progress cut short by a budget, outstanding required verification, or a specific transient/nondeterministic hypothesis may justify the choice. A completed deterministic failure calls for addressing its cause before repeating the same check.
 
-Check status or a delta first. Read only the detail needed for a changed result, a blocker, or a time-sensitive decision. Check before the decision deadline even without a signal. Reuse valid evidence.
+Check status or a delta first. Read only the detail needed for a changed result, a blocker, or a time-sensitive decision. Check before the decision deadline even without a signal. Before opening a large artifact or repeating a check, reuse an existing trustworthy verdict for the same revision, inputs, conditions and criterion. Use artifact identity (a stable ID or hash where useful) and the evidence link to avoid identical downloads, renders or inspection across sessions. Preserve independent review; a changed condition, concrete evidence gap or conflicting result warrants only the affected check.
 
 Before narrowing a read, compare its relevant results with the baseline on known changes and after session resumption. Keep the original scope until the same relevant items are found.
 
@@ -45,7 +45,7 @@ Prevent excess output before it enters the main context; do not rely on summariz
 - Set a finite return budget before execution. Use the tool's output limit when available; for token-based limits, start at or below 2,000 tokens unless named evidence requires more. Otherwise bound lines, bytes, or fields at the source. Do not wait for a single large-output threshold.
 - Filter, aggregate, or select at the source. For tests and builds, return the exit status, first actionable failure, and command before requesting more detail.
 - When full output is useful for later inspection, save it as described in Temporary Output and return only its path, size, compact summary, and first actionable failure. Inspect bounded slices from the artifact as needed.
-- For visual checks, keep the full artifact intact and start with one representative frame or crop per unresolved visual criterion, at the scale needed to judge it. Include surrounding layout when it affects the decision. Widen only when the visible evidence is insufficient; preserve required coverage and final delivery quality.
+- For visual checks, keep the full artifact intact and start with one representative frame or crop per unresolved visual criterion, at the scale needed to judge it. Include surrounding layout when it affects the decision. Widen only when the visible evidence is insufficient; preserve required coverage and final delivery quality. Share the existing evidence link and verdict, not repeated raw images or encoded payloads.
 - Do not create an artifact for disposable output that can be reduced at the source.
 
 ## Summary-First Reads
@@ -92,7 +92,7 @@ Prompt with scope, write boundary, non-goals, done condition, required proof, an
 
 Before a browser verification loop, name the states, required evidence, and a budget for the whole loop, not just each call.
 
-- Verify loading, selection, and errors with targeted state reads. Use a screenshot when layout, legibility, or another visual criterion needs it.
+- Use an existing supported API, query or bounded script for repeatable data extraction and comparison when it proves the same fact. Reserve browser steps for browser-dependent behavior or when no equivalent source exists. Verify loading, selection and errors with targeted state reads; use a screenshot for layout, legibility or another visual criterion.
 - Keep one usable visual result per state. Before recapturing, name the relevant change (such as build or viewport) or the unresolved visual question. If neither can change the next decision, stop or inspect the smallest failing component.
 - Return only the evidence needed for the current decision. When the budget is reached, narrow the check or stop with the remaining criterion named; extend it only for required verification.
 

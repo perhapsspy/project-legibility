@@ -4,6 +4,9 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+- Directors reuse matching owner evidence while preserving required independent review and user acceptance.
+- Prefer equivalent bounded APIs, queries or scripts for repeated data checks and avoid duplicate artifact inspection.
+
 ## [0.23.4] - 2026-12-20
 
 - Directors end the turn after an empty wait and resume on an outcome notification or agreed checkpoint.
