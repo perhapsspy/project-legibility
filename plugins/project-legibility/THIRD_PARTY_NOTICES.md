@@ -9,9 +9,9 @@ All listed sources use the MIT License; the license text is included in `LICENSE
 |---|---|---|---|
 | [agent-cost-efficiency](https://github.com/perhapsspy/agent-cost-efficiency) | [`2a4b14e12b3c`](https://github.com/perhapsspy/agent-cost-efficiency/commit/2a4b14e12b3c3d514197aab72e2b1da79965635c) | `agent-cost-efficiency` | MIT |
 | [agents-md-editor](https://github.com/perhapsspy/agents-md-editor) | [`f1fadd24ff7e`](https://github.com/perhapsspy/agents-md-editor/commit/f1fadd24ff7e4084cb73df48fd5110bc9549226b) | `agents-md-editor` | MIT |
-| [critical-review](https://github.com/perhapsspy/critical-review) | [`faab173f8633`](https://github.com/perhapsspy/critical-review/commit/faab173f86330261626523c6919c9f9025c176b5) | `critical-review` | MIT |
+| [critical-review](https://github.com/perhapsspy/critical-review) | [`d3b8af584ef1`](https://github.com/perhapsspy/critical-review/commit/d3b8af584ef101c0293896d4e39f3d47ea368a2b) | `critical-review` | MIT |
 | [interactive-state-flow](https://github.com/perhapsspy/interactive-state-flow) | [`c5cf6f916d23`](https://github.com/perhapsspy/interactive-state-flow/commit/c5cf6f916d23b890139df5ec79b54c232eba72d7) | `interactive-state-flow` | MIT |
-| [project-context](https://github.com/perhapsspy/project-context) | [`af6490aea894`](https://github.com/perhapsspy/project-context/commit/af6490aea894e80d9e8e267d80ec9498a5ec08cf) | `project-context`, `project-context-migration` | MIT |
+| [project-context](https://github.com/perhapsspy/project-context) | [`c41f4f2ec100`](https://github.com/perhapsspy/project-context/commit/c41f4f2ec10048bb0a61b3a693d00c642801c5e9) | `project-context`, `project-context-migration` | MIT |
 | [project-director](https://github.com/perhapsspy/project-director) | [`011e048811ce`](https://github.com/perhapsspy/project-director/commit/011e048811ce577cae510c82cde80a0f757e3e8c) | `project-director` | MIT |
 | [purpose-first-design](https://github.com/perhapsspy/purpose-first-design) | [`6fe694f3e446`](https://github.com/perhapsspy/purpose-first-design/commit/6fe694f3e446d07070e21eadeec528021603d239) | `purpose-first-design` | MIT |
 | [source-owner-audit](https://github.com/perhapsspy/source-owner-audit) | [`b0ae93ecac99`](https://github.com/perhapsspy/source-owner-audit/commit/b0ae93ecac997876cb9b0477b42f1f14f261e3ae) | `source-owner-audit` | MIT |

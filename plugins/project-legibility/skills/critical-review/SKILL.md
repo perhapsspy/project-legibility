@@ -9,7 +9,7 @@ Judge whether the artifact solves the original problem, what is missing, and wha
 
 ## Recover the criteria
 
-Compare the original request, latest corrections and adopted decisions, authoritative sources, and actual artifact. Establish purpose, scope, supported conditions, and observable completion. Reuse verified context; do not promote a proposal or earlier review comment into a requirement. Gather only information that could change the judgment. If a necessary decision is missing, pause only the work that depends on it.
+Compare the original request, latest corrections, adopted decisions, authoritative sources, and actual artifact. Identify the purpose, supported conditions, observable outcome, and what must stay fixed. Proposals, review comments, and prototypes alone do not establish requirements. Reuse verified evidence and pause only work that depends on a missing decision.
 
 ## Follow the affected use
 
@@ -22,7 +22,7 @@ Keep depth proportional to the decision. Apply specialist guidance when a concre
 
 ## Challenge the findings too
 
-Try to disprove your own proposal and each candidate finding: seek counterexamples, alternative causes, and simpler sufficient options. Ask both whether the work is sufficient and whether it is excessive. Reuse suitable shared implementations, while allowing a larger change when the approved purpose requires it; neither the existing design nor a small diff is inherently correct.
+Challenge each proposal and finding with counterexamples, other causes, and simpler options. Check both omissions and excess. Simplify within the requested scope and preserve adopted behavior and technology choices. Reuse suitable implementations, but accept larger changes when the purpose requires them.
 
 Tie a proposed procedure, endpoint, script, abstraction, guard, or document to an actual failure of the current requirement or supported conditions. Include consumer burden and duplicated information's maintenance cost. Remove recommendations whose rationale fails this check. Preserve permission, safety, and recovery boundaries supported by current evidence. Distinguish defects from optional improvements and unresolved decisions.
 

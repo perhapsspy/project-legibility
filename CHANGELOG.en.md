@@ -4,6 +4,11 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.6] - 2026-12-23
+
+- Project Context records the basis for adopted decisions and keeps proposals separate.
+- Critical Review preserves agreed behavior and technology choices during simplification and avoids treating prototypes as requirements.
+
 ## [0.23.5] - 2026-12-22
 
 - Directors reuse matching owner evidence while preserving required independent review and user acceptance.
