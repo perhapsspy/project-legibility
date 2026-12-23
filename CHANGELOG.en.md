@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.23.7] - 2026-12-23
+
+- Project Context carries current constraints and exclusions across handoffs and limits reversible assumptions to delegated implementation choices.
+
 ## [0.23.6] - 2026-12-23
 
 - Project Context records the basis for adopted decisions and keeps proposals separate.
