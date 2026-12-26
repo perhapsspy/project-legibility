@@ -4,6 +4,13 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-26
+
+- Combine Purpose First Design and Critical Review into `design-review`, with one judgment contract for open design choices and purpose-based review.
+- Rename `source-owner-audit` to `source-audit`, focused on independent source-of-truth and direct-consumer audits.
+- Streamline cost, structural review, project context and documentation guidance while retaining real evidence, verification and adopted decisions.
+- Compare the original and revised guidance in isolated basic and complex Astra 6.3 Medium cases.
+
 ## [0.23.7] - 2026-12-23
 
 - Project Context carries current constraints and exclusions across handoffs and limits reversible assumptions to delegated implementation choices.
