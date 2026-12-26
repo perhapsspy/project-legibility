@@ -78,26 +78,22 @@ After that, ask for work normally. `project-context` keeps the current objective
 
 ## Included skills
 
-Two core practices are joined by purpose-first direction setting, specialists for specific project problems, and separate operational or adoption helpers. See the [skill composition model](docs/PRODUCT.en.md) for their roles and selection, and the linked source repositories for detailed usage.
+Two core practices are joined by purpose-driven design and review, specialists for specific project problems, and separate operational or adoption helpers. See the [skill composition model](docs/PRODUCT.en.md) for their roles and selection, and the linked source repositories for detailed usage.
 
 ### Core practices
 
 - [`structure-first`](https://github.com/perhapsspy/structure-first): Keep code changes that reshape flow, state, responsibility, composition, or boundary contracts readable and verifiable, with settled meaning and translation boundaries owned once across representations.
 - [`project-context`](https://github.com/perhapsspy/project-context): Preserve the objectives, decisions, current state, and next actions of long-running work in the repository across sessions and agents.
 
-### Purpose-first direction
+### Purpose-driven design and review
 
-- [`purpose-first-design`](https://github.com/perhapsspy/purpose-first-design): Choose a materially open product or implementation direction, or reassess whether an existing direction still serves its purpose. Preserve locked boundaries and reduce unnecessary scope or commitments introduced by the answer.
+- [`design-review`](https://github.com/perhapsspy/critical-review): Choose a consequential design direction or review a plan, code, or artifact against its purpose. Preserve adopted decisions and constraints and judge omissions and excess using evidence and counterexamples.
 
-### Outcome review
-
-- [`critical-review`](https://github.com/perhapsspy/critical-review): When asked to review code, plans, designs, or related artifacts, assess purpose fulfillment, sufficiency, and excess using evidence and counterexamples, and challenge the findings themselves.
-
-In Codex, invoke it explicitly with `$project-legibility:critical-review Check whether this code fulfills the original requirements`.
+In Codex, invoke it explicitly with `$project-legibility:design-review Check whether this code fulfills the original requirements`.
 
 ### Specialists for specific problems
 
-- [`source-owner-audit`](https://github.com/perhapsspy/source-owner-audit): Read current evidence to determine what to follow, what differs, and which decisions remain open.
+- [`source-owner-audit`](https://github.com/perhapsspy/source-owner-audit): Read current evidence to confirm the authoritative source, direct consumers, divergences and unresolved evidence.
 - [`interactive-state-flow`](https://github.com/perhapsspy/interactive-state-flow): Keep complex interactions responsive, with the latest user intent governing state as asynchronous results arrive.
 - [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): Apply a quality pass from first draft through final review to settled human-authored documentation, clarifying current guidance and reader routes while removing traces of rejected decisions.
 - [`agents-md-editor`](https://github.com/perhapsspy/agents-md-editor): Keep always-read files such as `AGENTS.md` small, durable, and actionable as startup instructions.

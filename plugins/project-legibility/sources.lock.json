@@ -4,14 +4,14 @@
     {
       "id": "agent-cost-efficiency",
       "repository": "https://github.com/perhapsspy/agent-cost-efficiency.git",
-      "commit": "2a4b14e12b3c3d514197aab72e2b1da79965635c",
+      "commit": "1b57d7cb51d6844bf26a5e840aa71046c9e57a4e",
       "license": "MIT",
       "skills": [
         {
           "id": "agent-cost-efficiency",
           "sourcePath": "skills/agent-cost-efficiency",
           "targetPath": "skills/agent-cost-efficiency",
-          "integrity": "sha256:96e874a69cdf7b637fa75ff081add867db34bc9ff8fc9c159c5f7b724a1b4d3f"
+          "integrity": "sha256:b520a05d1f6cf129fd4272c1fdfad6644c503b481a8d2bb15c34abb607218b04"
         }
       ]
     },
@@ -32,14 +32,14 @@
     {
       "id": "critical-review",
       "repository": "https://github.com/perhapsspy/critical-review.git",
-      "commit": "d3b8af584ef101c0293896d4e39f3d47ea368a2b",
+      "commit": "18b2f2a6c4fcd837081876a87262fdf7e73e95c2",
       "license": "MIT",
       "skills": [
         {
-          "id": "critical-review",
-          "sourcePath": "skills/critical-review",
-          "targetPath": "skills/critical-review",
-          "integrity": "sha256:bd3637844454fd4a96bb22ff0d5b98356a38eb9c2ef68862c3860877b5b695fa"
+          "id": "design-review",
+          "sourcePath": "skills/design-review",
+          "targetPath": "skills/design-review",
+          "integrity": "sha256:686f26011e7017565ef9a6934e53b6e6a70b562accb6b7c05c33ab7c622fa766"
         }
       ]
     },
@@ -92,30 +92,16 @@
       ]
     },
     {
-      "id": "purpose-first-design",
-      "repository": "https://github.com/perhapsspy/purpose-first-design.git",
-      "commit": "6fe694f3e446d07070e21eadeec528021603d239",
-      "license": "MIT",
-      "skills": [
-        {
-          "id": "purpose-first-design",
-          "sourcePath": "skills/purpose-first-design",
-          "targetPath": "skills/purpose-first-design",
-          "integrity": "sha256:82de063188aa06a9689286247595cc0df811b2fd18c06303589c4be6d1629443"
-        }
-      ]
-    },
-    {
       "id": "source-owner-audit",
       "repository": "https://github.com/perhapsspy/source-owner-audit.git",
-      "commit": "b0ae93ecac997876cb9b0477b42f1f14f261e3ae",
+      "commit": "4d97bb1f3f033faafece9e181ac12ed606ef29af",
       "license": "MIT",
       "skills": [
         {
           "id": "source-owner-audit",
           "sourcePath": "skills/source-owner-audit",
           "targetPath": "skills/source-owner-audit",
-          "integrity": "sha256:c1e8c8c4dae2b8d5dff764b913ddf9f08d5d75d78e2f752b94c1a1b07ff944bf"
+          "integrity": "sha256:842ad0ffa500217f2d44aadf443fba575a11e5cf5ee1a66e63726d9ac14ca671"
         }
       ]
     },

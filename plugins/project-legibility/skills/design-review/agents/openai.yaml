@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Review"
+  short_description: "Choose or review a direction against its purpose"
+  default_prompt: "Use $design-review to evaluate this direction or result against adopted requirements, evidence, and meaningful counterexamples."

@@ -58,22 +58,22 @@
       "rationale": "The request explicitly assigns multi-task supervision and requires a dependency decision."
     },
     {
-      "id": "purpose-first-design-reuse-decision",
-      "skill": "purpose-first-design",
+      "id": "design-review-reuse-decision",
+      "skill": "design-review",
       "prompt": "Before coding, decide whether reusing the existing admin workflow fits the new end-user purpose and constraints.",
       "expected": "select",
       "rationale": "An early reuse decision could steer implementation away from the stated purpose."
     },
     {
-      "id": "purpose-first-design-new-feature-direction",
-      "skill": "purpose-first-design",
+      "id": "design-review-new-feature-direction",
+      "skill": "design-review",
       "prompt": "Before coding a new notification-preferences flow, choose a direction that preserves per-channel control, mobile usability, and an observable save confirmation.",
       "expected": "select",
       "rationale": "The new feature needs an early direction grounded in purpose, constraints, and observable success without depending on an existing implementation."
     },
     {
-      "id": "purpose-first-design-temporary-implementation",
-      "skill": "purpose-first-design",
+      "id": "design-review-temporary-implementation",
+      "skill": "design-review",
       "prompt": "Before building the permanent billing integration, choose whether a temporary implementation can validate the checkout purpose without weakening the locked refund and audit boundaries.",
       "expected": "select",
       "rationale": "A temporary implementation is an early product and implementation-planning choice whose direction must preserve locked boundaries and observable validation."
@@ -156,22 +156,22 @@
       "rationale": "Final document-level cleanup of a selected current-canon package remains in scope."
     },
     {
-      "id": "critical-review-code-purpose",
-      "skill": "critical-review",
+      "id": "design-review-code-purpose",
+      "skill": "design-review",
       "prompt": "Review this diff against the original request and report missing behavior or unnecessary complexity. Do not modify files.",
       "expected": "select",
       "rationale": "The request asks for an evidence-backed judgment of an implementation."
     },
     {
-      "id": "critical-review-design-sufficiency",
-      "skill": "critical-review",
+      "id": "design-review-design-sufficiency",
+      "skill": "design-review",
       "prompt": "Review this rollout design for whether it fulfills the user goal and is sufficient without adding unnecessary process.",
       "expected": "select",
       "rationale": "The request reviews a design artifact rather than choosing a new direction."
     },
     {
-      "id": "critical-review-own-proposal",
-      "skill": "critical-review",
+      "id": "design-review-own-proposal",
+      "skill": "design-review",
       "prompt": "Challenge your own proposal with counterexamples and give a final check of whether it is sufficient and proportionate.",
       "expected": "select",
       "rationale": "An explicit adversarial re-review should also test the findings themselves."

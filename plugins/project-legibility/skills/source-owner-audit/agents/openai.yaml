@@ -1,4 +1,4 @@
 interface:
   display_name: "Source Owner Audit"
-  short_description: "Find the right source before changing anything"
-  default_prompt: "Use $source-owner-audit to find what this should follow and show where it differs without editing files."
+  short_description: "Audit current source and direct consumers"
+  default_prompt: "Use $source-owner-audit to confirm the current source of truth and direct consumers without editing files."

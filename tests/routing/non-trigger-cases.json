@@ -65,8 +65,8 @@
       "rationale": "Parallel execution does not request supervision."
     },
     {
-      "id": "purpose-first-design-settled-copy",
-      "skill": "purpose-first-design",
+      "id": "design-review-settled-copy",
+      "skill": "design-review",
       "prompt": "Apply the already-approved one-word copy correction.",
       "expected": "do-not-select",
       "rationale": "The direction is settled and the change is mechanical."
@@ -128,22 +128,22 @@
       "rationale": "A trivial mechanical edit does not need the specialist documentation workflow."
     },
     {
-      "id": "critical-review-ordinary-implementation",
-      "skill": "critical-review",
+      "id": "design-review-ordinary-implementation",
+      "skill": "design-review",
       "prompt": "Implement the approved CSV exporter and verify its existing behavior.",
       "expected": "do-not-select",
       "rationale": "Implementation and its verification do not request a separate critical review."
     },
     {
-      "id": "critical-review-summary",
-      "skill": "critical-review",
+      "id": "design-review-summary",
+      "skill": "design-review",
       "prompt": "Summarize the decisions in this approved design in three sentences.",
       "expected": "do-not-select",
       "rationale": "Summarization does not ask to assess the artifact."
     },
     {
-      "id": "critical-review-wording",
-      "skill": "critical-review",
+      "id": "design-review-wording",
+      "skill": "design-review",
       "prompt": "Correct the grammar in this paragraph while preserving its meaning.",
       "expected": "do-not-select",
       "rationale": "Wording edits do not request purpose or sufficiency review."
