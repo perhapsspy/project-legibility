@@ -1,4 +1,0 @@
-interface:
-  display_name: "Source Owner Audit"
-  short_description: "Audit current source and direct consumers"
-  default_prompt: "Use $source-owner-audit to confirm the current source of truth and direct consumers without editing files."

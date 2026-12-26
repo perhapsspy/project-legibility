@@ -86,8 +86,8 @@
       "rationale": "The change needs one readable implementation owner and guarded projection boundaries for a settled meaning at material risk of drift."
     },
     {
-      "id": "source-owner-audit-canonical-config",
-      "skill": "source-owner-audit",
+      "id": "source-audit-canonical-config",
+      "skill": "source-audit",
       "prompt": "Determine which config, API contract, or current behavior is the authoritative source for this port.",
       "expected": "select",
       "rationale": "The task is a read-only source-of-truth audit."

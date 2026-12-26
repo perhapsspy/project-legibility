@@ -9,7 +9,7 @@ Find the owner. Trace the flow. Change the smallest responsible unit. Verify the
 
 ## Runtime Contract
 
-For broad bug reviews across several owners, follow [Reviewing Across Owners](references/reviewing.md). Use the first allocation for contract-counterexample investigation and focused checks, then checkpoint and load the deferred challenge. Complete both phases and integration within this invocation and the original budget. Do not preload the challenge or depend on another message or agent to switch phases.
+For broad bug reviews across several owners, use [Reviewing Across Owners](references/reviewing.md) for contract-counterexample investigation and challenge. Keep both within the original task scope and budget; choose the order and depth from the evidence.
 
 1. Choose the smallest **current unit** that owns the behavior or rule, not merely its symptom or output. State the intent and minimum observable completion condition. For a bug, establish the observable failure before restructuring.
 2. Scope the trace by the affected contract, not merely the current branch. Identify which supported entries and outputs that contract covers, and compare their guards and input or state dependencies with its required preconditions. Trace the needed path from a supported entry through its guards and source state to a state change, external effect, or public result, including read-only results and the conditions that suppress them. For shared guards, vary one prerequisite and check which independent outcomes it suppresses. Include types, tests, docs, and config only when leaving them unchanged would break the behavior, contract, or meaningful verification.

@@ -8,7 +8,7 @@
     "project-context",
     "project-context-migration",
     "project-director",
-    "source-owner-audit",
+    "source-audit",
     "structure-first",
     "test-design",
     "tighten-docs"

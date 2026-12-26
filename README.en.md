@@ -93,9 +93,9 @@ In Codex, invoke it explicitly with `$project-legibility:design-review Check whe
 
 ### Specialists for specific problems
 
-- [`source-owner-audit`](https://github.com/perhapsspy/source-owner-audit): Read current evidence to confirm the authoritative source, direct consumers, divergences and unresolved evidence.
+- [`source-audit`](https://github.com/perhapsspy/source-owner-audit): Read current evidence to confirm the authoritative source, direct consumers, divergences and unresolved evidence.
 - [`interactive-state-flow`](https://github.com/perhapsspy/interactive-state-flow): Keep complex interactions responsive, with the latest user intent governing state as asynchronous results arrive.
-- [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): Apply a quality pass from first draft through final review to settled human-authored documentation, clarifying current guidance and reader routes while removing traces of rejected decisions.
+- [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): Clarify current guidance and reader routes in consequential settled documentation and remove traces of discarded decisions.
 - [`agents-md-editor`](https://github.com/perhapsspy/agents-md-editor): Keep always-read files such as `AGENTS.md` small, durable, and actionable as startup instructions.
 
 ### Optional operational and adoption helpers

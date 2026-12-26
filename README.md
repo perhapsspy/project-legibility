@@ -93,9 +93,9 @@ Codex에서는 `$project-legibility:design-review 이 코드가 원래 요구를
 
 ### 문제별 전문 스킬
 
-- [`source-owner-audit`](https://github.com/perhapsspy/source-owner-audit): 현재 정본과 직접 소비자, 확인된 차이와 미결 근거를 읽기 전용으로 조사합니다.
+- [`source-audit`](https://github.com/perhapsspy/source-owner-audit): 현재 정본과 직접 소비자, 확인된 차이와 미결 근거를 읽기 전용으로 조사합니다.
 - [`interactive-state-flow`](https://github.com/perhapsspy/interactive-state-flow): 복잡한 상호작용에서도 빠르게 반응하고 최신 사용자 의도가 화면 상태를 이끄는 흐름을 만듭니다.
-- [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): 의미가 정해진 사람이 작성하는 문서에 초안부터 최종 리뷰까지 참여해 현재 안내와 독자 경로를 분명히 하고, 폐기된 판단의 흔적을 제거합니다.
+- [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): 독자 행동이나 현재 규칙이 중요한 문서를 정리해 최신 안내와 경로를 분명히 하고 폐기된 판단의 흔적을 제거합니다.
 - [`agents-md-editor`](https://github.com/perhapsspy/agents-md-editor): `AGENTS.md` 같은 항상 읽는 지침을 작고 오래 유효하며 행동 가능한 시작 규칙으로 유지합니다.
 
 ### 필요할 때 쓰는 운영·도입 보조

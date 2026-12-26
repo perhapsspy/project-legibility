@@ -72,8 +72,8 @@
       "rationale": "The direction is settled and the change is mechanical."
     },
     {
-      "id": "source-owner-audit-owner-confirmed",
-      "skill": "source-owner-audit",
+      "id": "source-audit-owner-confirmed",
+      "skill": "source-audit",
       "prompt": "Implement the change using the API contract already confirmed as authoritative.",
       "expected": "do-not-select",
       "rationale": "Source ownership is already proven and the task has moved to implementation."

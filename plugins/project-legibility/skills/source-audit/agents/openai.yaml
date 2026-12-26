@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Audit"
+  short_description: "Audit current source and direct consumers"
+  default_prompt: "Use $source-audit to confirm the current source of truth and direct consumers without editing files."

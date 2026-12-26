@@ -32,14 +32,14 @@
     {
       "id": "critical-review",
       "repository": "https://github.com/perhapsspy/critical-review.git",
-      "commit": "18b2f2a6c4fcd837081876a87262fdf7e73e95c2",
+      "commit": "e536e407b455ca810e4a4d04a7b124813e2d1b65",
       "license": "MIT",
       "skills": [
         {
           "id": "design-review",
           "sourcePath": "skills/design-review",
           "targetPath": "skills/design-review",
-          "integrity": "sha256:686f26011e7017565ef9a6934e53b6e6a70b562accb6b7c05c33ab7c622fa766"
+          "integrity": "sha256:932f6467759d5902dbe6148bc1f6f68f67c0b07f16ff6d896a1bdc859fdc1fd7"
         }
       ]
     },
@@ -60,14 +60,14 @@
     {
       "id": "project-context",
       "repository": "https://github.com/perhapsspy/project-context.git",
-      "commit": "e051ab9766d18dc21cb1331afca16952109ab783",
+      "commit": "de95da694595161f9e97119284545b7cbff92aac",
       "license": "MIT",
       "skills": [
         {
           "id": "project-context",
           "sourcePath": "skills/project-context",
           "targetPath": "skills/project-context",
-          "integrity": "sha256:491c1775afbc8377182a49d49995f9cc2f4679c048e98f87543ccfaeab197e16"
+          "integrity": "sha256:be7b3b2c246975bd53cba37508496066af4a2a868c021b4a758a9f396960bb3b"
         },
         {
           "id": "project-context-migration",
@@ -94,28 +94,28 @@
     {
       "id": "source-owner-audit",
       "repository": "https://github.com/perhapsspy/source-owner-audit.git",
-      "commit": "4d97bb1f3f033faafece9e181ac12ed606ef29af",
+      "commit": "fe58caa837ae656601784a20268ed928cbe4d3ad",
       "license": "MIT",
       "skills": [
         {
-          "id": "source-owner-audit",
-          "sourcePath": "skills/source-owner-audit",
-          "targetPath": "skills/source-owner-audit",
-          "integrity": "sha256:842ad0ffa500217f2d44aadf443fba575a11e5cf5ee1a66e63726d9ac14ca671"
+          "id": "source-audit",
+          "sourcePath": "skills/source-audit",
+          "targetPath": "skills/source-audit",
+          "integrity": "sha256:6da0ccf597b6b42976fb1b7ca3fb71cb0ec767525347ec68deb3a965924177a7"
         }
       ]
     },
     {
       "id": "structure-first",
       "repository": "https://github.com/perhapsspy/structure-first.git",
-      "commit": "3ea3701fa43c32cb671e16cdf0e1bae9340b55a9",
+      "commit": "41a2b11c844c921faf086c5f36225a1d184631a8",
       "license": "MIT",
       "skills": [
         {
           "id": "structure-first",
           "sourcePath": "skills/structure-first",
           "targetPath": "skills/structure-first",
-          "integrity": "sha256:09e871fff19f04a8ccf3994fae0c09d964b1c414b9e1f3c2801236d304739432"
+          "integrity": "sha256:8362b807411716162e671006d46c0ccd4a04ffe9c493b53932dd337c83985910"
         }
       ]
     },
@@ -136,14 +136,14 @@
     {
       "id": "tighten-docs",
       "repository": "https://github.com/perhapsspy/tighten-docs.git",
-      "commit": "11736895d2ac4bc68b42ef81f752f2241e0968b5",
+      "commit": "19a4cf61bcb6fdffd0843aa338f6d8db042a500f",
       "license": "MIT",
       "skills": [
         {
           "id": "tighten-docs",
           "sourcePath": "skills/tighten-docs",
           "targetPath": "skills/tighten-docs",
-          "integrity": "sha256:10072160f3e75c19ee835a1ca9d713dcb2a931d3769123cc851d973fd07c05bc"
+          "integrity": "sha256:8759299e8e6fb0a575ed86d722bb900f4453a33efa8b9ad93d49b151b7c20214"
         }
       ]
     }

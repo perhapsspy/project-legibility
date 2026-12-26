@@ -1,5 +1,5 @@
 ---
-name: source-owner-audit
+name: source-audit
 description: "Use for read-only investigations of current source of truth, direct consumers, ownership, or parity with an authoritative source. Skip ordinary source discovery while implementing, designing or reviewing."
 ---
 

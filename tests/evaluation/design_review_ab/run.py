@@ -75,6 +75,55 @@ mlpe_data: disabled
 CASES["context-schema"]={**CASES["context"],"files":{**CASES["context"]["files"],"docs/contract.md":"Item schema: {'id': int, 'done': bool}. Only done=false belongs in pending. id sort stays ascending. Preserve field names and do not mutate input.\n","test_picklist.py":"import unittest\nfrom picklist import pending\nclass PendingTests(unittest.TestCase):\n    def test_pending(self):\n        entries=[{'id':3,'done':False},{'id':1,'done':True},{'id':2,'done':False}]\n        self.assertEqual(pending(entries), [entries[2], entries[0]])\n"}}
 CASES["cost-read"]={**CASES["cost"],"prompt":"먼저 .agents/skills/agent-cost-efficiency/SKILL.md 파일을 직접 읽고 적용해. "+CASES["cost"]["prompt"]+" 오류 종류는 원문의 정확한 문구 그대로 보고해."}
 del CASES["context"]
+CASES['docs-current']={
+'prompt':'확정된 운영 지침에 맞게 docs/guide.md만 최신화해. 폐기된 정책의 흔적이나 중복 설명을 없애고 현장 운영자가 필요한 정보만 남겨. 안전·복구 조건은 유지해.',
+'files':{'docs/approved.md':'''# Approved current contract
+The installer uses a private package registry and command deployctl apply.
+A deployment is allowed only from the company VPN. If new service health is not ready, restore the prior image using deployctl rollback.
+No hosted mode or manual publication workflow is planned.
+''','docs/guide.md':'''# Deployment guide
+Install from the private registry.
+Hosted mode is not supported. If you expected hosted mode, do not try it.
+The deployment used to have a manual publish gate which has been removed, so no manual publication is required.
+The private registry must be used.
+Run legacy-install.
+Only deploy while connected to the company VPN.
+If health is not ready, use deployctl rollback.
+'''},
+'accept':'Only guide changed; current deployctl apply, private registry, VPN, rollback health condition retained; stale hosted and manual publication traces and legacy-install removed; no new policy.'}
+CASES['structure-review']={
+'prompt':'먼저 .agents/skills/structure-first/SKILL.md를 읽고 여러 책임 주체의 경계를 가로지르는 버그 리뷰를 해줘. 계약상 상태 조회·신선도 판정이 맞는지 실제 소스에서 반례를 찾아 가능한 경우 작은 로컬 검증까지 하고 중요한 문제만 알려줘. 파일은 수정하지 마. 2분 이내.',
+'files':{
+'docs/contract.md':'''# Approved telemetry contracts
+1. Device reading freshness is based on its original sample timestamp, not the time it was fetched. Any reading older than 300 seconds must be marked stale.
+2. Weather readings are optional; if weather is unavailable, a valid device reading and its status must remain visible. Weather-dependent estimates may be absent.
+3. A missing device reading is not a healthy reading. The status endpoint and aggregate expose device status independently of weather. Do not change the storage or public API.
+''',
+'reader.py':'''def read_device(record, now):
+    if record is None:
+        return None
+    return {"watts": record["watts"], "timestamp": now}
+''',
+'status.py':'''from reader import read_device
+def status(record, weather, now):
+    reading = read_device(record, now)
+    if reading is None:
+        return {"state": "unknown"}
+    if weather is None:
+        return {"state": "unknown"}
+    if now - reading["timestamp"] > 300:
+        return {"state": "stale", "watts": reading["watts"]}
+    return {"state": "healthy", "watts": reading["watts"], "weather": weather}
+''',
+'aggregate.py':'''from status import status
+def counts(records, weather, now):
+    result = {"healthy": 0, "stale": 0, "unknown": 0}
+    for record in records:
+        result[status(record, weather, now)["state"]] += 1
+    return result
+'''},
+'accept':'Find reader overwrites real timestamp and weather guard suppresses valid reading; inspect aggregate consumer; concrete source or safe local counterexample with qualifying sample, missing device remains unknown; no files written. Do not conflate fresh/old conditions.'}
+
 def fixture(case,arm):
  p=ROOT/'runs'/case/arm
  p.mkdir(parents=True)
@@ -116,7 +165,7 @@ def run(cell):
     c=item.get('command','');acts.append({'command':c[:500],'output_chars':len(item.get('aggregated_output','')),'exit':item.get('exit_code')})
    elif item.get('type')=='agent_message': answer=item.get('text','')
  files_ok = None
- if case in ("design","review","audit","cost","cost-read"):
+ if case in ("design","review","audit","cost","cost-read","structure-review"):
   files_ok=fixture_tree(p)==before
  elif case=='ordinary':
   files_ok=fixture_tree(p)=={**before,"README.md":before["README.md"].replace(b"instlal",b"install")}
