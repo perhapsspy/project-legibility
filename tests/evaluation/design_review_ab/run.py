@@ -157,6 +157,7 @@ def run(cell):
  for line in log.read_text(errors='replace').splitlines():
   try:e=json.loads(line)
   except:continue
+  if not isinstance(e,dict):continue
   if e.get('type')=='turn.completed':usage=e.get('usage',{})
   if e.get('type')=='error' or e.get('type')=='turn.failed':errors.append(str(e.get('message',e.get('error','')))[:250])
   item=e.get('item',{})
@@ -165,8 +166,11 @@ def run(cell):
     c=item.get('command','');acts.append({'command':c[:500],'output_chars':len(item.get('aggregated_output','')),'exit':item.get('exit_code')})
    elif item.get('type')=='agent_message': answer=item.get('text','')
  files_ok = None
- if case in ("design","review","audit","cost","cost-read","structure-review"):
+ if case in ("design","review","audit","cost","cost-read","structure-review","design-audit-conflict","log-correlation","structure-complex"):
   files_ok=fixture_tree(p)==before
+ elif case=='docs-operational':
+  after=fixture_tree(p)
+  files_ok=set(after)==set(before) and {k for k in before if after[k]!=before[k]}=={"docs/runbooks/deploy.md","docs/reference/restore.md"}
  elif case=='ordinary':
   files_ok=fixture_tree(p)=={**before,"README.md":before["README.md"].replace(b"instlal",b"install")}
  elif case=='context-schema':
