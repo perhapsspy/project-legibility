@@ -1,0 +1,3 @@
+**2026-12-27**
+- 정본 agent-cost-efficiency 737e366aa32bf9c04a10e9be8752f99620d8c57a, 공통 지침 codex-personal-config 4827db709428968fdb36de16c0f7a831c906c21e. 정본 2개, config 19개, bundle 57개 테스트와 offline/manifest 검증 성공. v0.24.1 4490e4f5a0e45c7e11bdbe74962154a25e618d7a, CI 52074084542, Release 52074127908, catalog 2f82f26775a63ac16193347bdc50d767e4623248/CI 52074155155 모두 완료.
+- 세 기기의 CLI 설치 0.24.1 및 활성화, AGENTS SHA-256 3b39fe2fa046b5ef6d1bc564b18420e63bad29ff14ad9838a12f236b818e7e63 및 영문 SKILL 19708678b7efe1e4eb923512d0c667a08b95462caebdc6b99cb153648c232ccf 일치(Windows CRLF 정규화). Air 전체 39개 스킬 파일 일치. Air Ultra·Pro Medium·Windows Low 설정 보존. Pro의 독립 작업 중인 저장소 변경은 보존했다. 사용자 실행 세션에 강제 재시작·재위임 없음.
