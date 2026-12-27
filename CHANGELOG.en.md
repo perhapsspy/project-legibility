@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.24.1] - 2026-12-27
+
+- Clarify that self-contained delegation should opt out of parent history when supported and pass only the needed context.
+
 ## [0.24.0] - 2026-12-26
 
 - Combine Purpose First Design and Critical Review into `design-review`, with one judgment contract for open design choices and purpose-based review.
