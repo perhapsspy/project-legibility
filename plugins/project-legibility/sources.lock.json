@@ -136,14 +136,14 @@
     {
       "id": "tighten-docs",
       "repository": "https://github.com/perhapsspy/tighten-docs.git",
-      "commit": "19a4cf61bcb6fdffd0843aa338f6d8db042a500f",
+      "commit": "fdcc7f4edd56042ad11b5a3e72cc0d13fff038ac",
       "license": "MIT",
       "skills": [
         {
           "id": "tighten-docs",
           "sourcePath": "skills/tighten-docs",
           "targetPath": "skills/tighten-docs",
-          "integrity": "sha256:8759299e8e6fb0a575ed86d722bb900f4453a33efa8b9ad93d49b151b7c20214"
+          "integrity": "sha256:95ebf46df46d5ebf2d43c51a1203faf63550cdf7019b0ad94a8a9b8b665fe7d1"
         }
       ]
     }

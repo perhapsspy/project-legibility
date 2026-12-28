@@ -196,6 +196,20 @@
       "prompt": "최근 main에 들어간 변경과 프로젝트 보드의 오래된 작업 현황을 대조해 정리해 줘.",
       "expected": "select",
       "rationale": "Explicit work-status reconciliation."
+    },
+    {
+      "id": "tighten-docs-overview-whole-subject",
+      "skill": "tighten-docs",
+      "prompt": "Review this repository overview so a new reader can understand the product and its main capabilities without overemphasizing recent changes.",
+      "expected": "select",
+      "rationale": "The document needs balanced reader understanding and accurate coverage, not only procedure or rule changes."
+    },
+    {
+      "id": "tighten-docs-evidence-report",
+      "skill": "tighten-docs",
+      "prompt": "Draft a concise customer-facing results report from these confirmed measurements and limitations.",
+      "expected": "select",
+      "rationale": "The document must communicate supported results, scope and limitations proportionately to its audience."
     }
   ]
 }

@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.26.0] - 2026-12-28
+
+- Broaden `tighten-docs` to reader understanding and substantive documentation changes, with proportional coverage, information structure, and evidence checks. Preserve existing safety, ownership and small-edit boundaries.
+
 ## [0.25.2] - 2026-12-28
 
 - Align canonical repository names and source references with the current skill names; skill content and invocation contracts are unchanged.

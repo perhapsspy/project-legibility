@@ -50,7 +50,7 @@ When using `CLAUDE.md` in Claude Code, import shared instructions with `@AGENTS.
 | [project-context](https://github.com/perhapsspy/project-context) | Preserve objectives, decisions, and verification state so work can continue in the repository. |
 | [project-tracking](https://github.com/perhapsspy/project-tracking) | Keep existing issue trackers aligned with actual work and verified outcomes. |
 | [project-context-migration](https://github.com/perhapsspy/project-context/tree/main/skills/project-context-migration) | Consolidate scattered working context into the project-context structure. |
-| [tighten-docs](https://github.com/perhapsspy/tighten-docs) | Clarify documentation around its current meaning and reader actions. |
+| [tighten-docs](https://github.com/perhapsspy/tighten-docs) | Draft and refine documentation for accurate reader understanding and use. |
 | [agents-md-editor](https://github.com/perhapsspy/agents-md-editor) | Keep always-read agent instructions small and durable. |
 | [agent-cost-efficiency](https://github.com/perhapsspy/agent-cost-efficiency) | Reduce avoidable agent costs while preserving required quality and verification. |
 

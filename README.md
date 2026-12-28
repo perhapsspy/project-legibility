@@ -50,7 +50,7 @@ Claude Code에서 `CLAUDE.md`를 사용하는 경우 `@AGENTS.md`로 공통 지�
 | [project-context](https://github.com/perhapsspy/project-context) | 작업 목표, 결정과 검증 상태를 저장소에 남겨 작업을 이어갑니다. |
 | [project-tracking](https://github.com/perhapsspy/project-tracking) | 기존 이슈 트래커를 실제 작업과 검증 결과에 맞춰 유지합니다. |
 | [project-context-migration](https://github.com/perhapsspy/project-context/tree/main/skills/project-context-migration) | 흩어진 작업 맥락을 project-context 구조로 정리합니다. |
-| [tighten-docs](https://github.com/perhapsspy/tighten-docs) | 문서를 현재 의미와 독자 행동에 맞게 정리합니다. |
+| [tighten-docs](https://github.com/perhapsspy/tighten-docs) | 독자가 내용을 명확히 이해하고 활용하도록 문서를 작성하고 정리합니다. |
 | [agents-md-editor](https://github.com/perhapsspy/agents-md-editor) | 에이전트가 항상 읽는 지침을 작고 오래 유효하게 유지합니다. |
 | [agent-cost-efficiency](https://github.com/perhapsspy/agent-cost-efficiency) | 필요한 품질과 검증을 유지하며 불필요한 에이전트 비용을 줄입니다. |
 
