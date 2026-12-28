@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.25.2] - 2026-12-28
+
+- Align canonical repository names and source references with the current skill names; skill content and invocation contracts are unchanged.
+
 ## [0.25.1] - 2026-12-28
 
 - Clarify supported-path root-cause correction in structure-first and choosing direct verification before implementation in test-design.

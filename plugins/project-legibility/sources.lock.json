@@ -30,8 +30,8 @@
       ]
     },
     {
-      "id": "critical-review",
-      "repository": "https://github.com/perhapsspy/critical-review.git",
+      "id": "design-review",
+      "repository": "https://github.com/perhapsspy/design-review.git",
       "commit": "e536e407b455ca810e4a4d04a7b124813e2d1b65",
       "license": "MIT",
       "skills": [
@@ -78,8 +78,8 @@
       ]
     },
     {
-      "id": "project-director",
-      "repository": "https://github.com/perhapsspy/project-director.git",
+      "id": "project-tracking",
+      "repository": "https://github.com/perhapsspy/project-tracking.git",
       "commit": "268aa7313a084007beaacf55c9b47129076fb83c",
       "license": "MIT",
       "skills": [
@@ -92,9 +92,9 @@
       ]
     },
     {
-      "id": "source-owner-audit",
-      "repository": "https://github.com/perhapsspy/source-owner-audit.git",
-      "commit": "fe58caa837ae656601784a20268ed928cbe4d3ad",
+      "id": "source-audit",
+      "repository": "https://github.com/perhapsspy/source-audit.git",
+      "commit": "7d6d0d2590bcc8749056cb9fc5a32769321f2179",
       "license": "MIT",
       "skills": [
         {

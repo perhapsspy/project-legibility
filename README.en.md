@@ -87,20 +87,20 @@ Two core practices are joined by purpose-driven design and review, specialists f
 
 ### Purpose-driven design and review
 
-- [`design-review`](https://github.com/perhapsspy/critical-review): Choose a consequential design direction or review a plan, code, or artifact against its purpose. Preserve adopted decisions and constraints and judge omissions and excess using evidence and counterexamples.
+- [`design-review`](https://github.com/perhapsspy/design-review): Choose a consequential design direction or review a plan, code, or artifact against its purpose. Preserve adopted decisions and constraints and judge omissions and excess using evidence and counterexamples.
 
 In Codex, invoke it explicitly with `$project-legibility:design-review Check whether this code fulfills the original requirements`.
 
 ### Specialists for specific problems
 
-- [`source-audit`](https://github.com/perhapsspy/source-owner-audit): Read current evidence to confirm the authoritative source, direct consumers, divergences and unresolved evidence.
+- [`source-audit`](https://github.com/perhapsspy/source-audit): Read current evidence to confirm the authoritative source, direct consumers, divergences and unresolved evidence.
 - [`interactive-state-flow`](https://github.com/perhapsspy/interactive-state-flow): Keep complex interactions responsive, with the latest user intent governing state as asynchronous results arrive.
 - [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): Clarify current guidance and reader routes in consequential settled documentation and remove traces of discarded decisions.
 - [`agents-md-editor`](https://github.com/perhapsspy/agents-md-editor): Keep always-read files such as `AGENTS.md` small, durable, and actionable as startup instructions.
 
 ### Optional operational and adoption helpers
 
-- [`project-tracking`](https://github.com/perhapsspy/project-director) — Keep existing issues and project boards aligned with actual work and verified results, whether working alone or coordinating sessions.
+- [`project-tracking`](https://github.com/perhapsspy/project-tracking) — Keep existing issues and project boards aligned with actual work and verified results, whether working alone or coordinating sessions.
 - [`agent-cost-efficiency`](https://github.com/perhapsspy/agent-cost-efficiency): Reduce avoidable reading, output, execution, observation, and delegation cost while preserving required verification and result quality.
 - [`project-context-migration`](https://github.com/perhapsspy/project-context): Audit an existing repository with scattered working context and move only the necessary material into the `project-context` structure.
 

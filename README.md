@@ -87,20 +87,20 @@ Claude Code가 기존 `CLAUDE.md`를 읽고 있다면 그 파일에서 `@AGENTS.
 
 ### 목적에 따른 설계·검토
 
-- [`design-review`](https://github.com/perhapsspy/critical-review): 중요한 설계 방향을 정하거나 기획·코드·산출물이 목적을 충족하는지 검토합니다. 확정된 결정과 제약을 유지하고 실제 근거와 반례로 부족함과 과함을 판단합니다.
+- [`design-review`](https://github.com/perhapsspy/design-review): 중요한 설계 방향을 정하거나 기획·코드·산출물이 목적을 충족하는지 검토합니다. 확정된 결정과 제약을 유지하고 실제 근거와 반례로 부족함과 과함을 판단합니다.
 
 Codex에서는 `$project-legibility:design-review 이 코드가 원래 요구를 충족하는지 검토해줘`처럼 명시 호출할 수 있습니다.
 
 ### 문제별 전문 스킬
 
-- [`source-audit`](https://github.com/perhapsspy/source-owner-audit): 현재 정본과 직접 소비자, 확인된 차이와 미결 근거를 읽기 전용으로 조사합니다.
+- [`source-audit`](https://github.com/perhapsspy/source-audit): 현재 정본과 직접 소비자, 확인된 차이와 미결 근거를 읽기 전용으로 조사합니다.
 - [`interactive-state-flow`](https://github.com/perhapsspy/interactive-state-flow): 복잡한 상호작용에서도 빠르게 반응하고 최신 사용자 의도가 화면 상태를 이끄는 흐름을 만듭니다.
 - [`tighten-docs`](https://github.com/perhapsspy/tighten-docs): 독자 행동이나 현재 규칙이 중요한 문서를 정리해 최신 안내와 경로를 분명히 하고 폐기된 판단의 흔적을 제거합니다.
 - [`agents-md-editor`](https://github.com/perhapsspy/agents-md-editor): `AGENTS.md` 같은 항상 읽는 지침을 작고 오래 유효하며 행동 가능한 시작 규칙으로 유지합니다.
 
 ### 필요할 때 쓰는 운영·도입 보조
 
-- [`project-tracking`](https://github.com/perhapsspy/project-director) — 기존 이슈와 프로젝트 보드를 실제 작업 및 검증 결과와 일치시킵니다. 단독 세션에도 적용되며 별도 감독을 요구하지 않습니다.
+- [`project-tracking`](https://github.com/perhapsspy/project-tracking) — 기존 이슈와 프로젝트 보드를 실제 작업 및 검증 결과와 일치시킵니다. 단독 세션에도 적용되며 별도 감독을 요구하지 않습니다.
 - [`agent-cost-efficiency`](https://github.com/perhapsspy/agent-cost-efficiency): 필요한 검증과 결과 품질을 유지하며 읽기·출력·실행·관측·위임의 불필요한 비용을 줄입니다.
 - [`project-context-migration`](https://github.com/perhapsspy/project-context): 작업 맥락이 흩어진 기존 저장소를 검토해 필요한 자료만 `project-context` 구조에 정착시킵니다.
 
