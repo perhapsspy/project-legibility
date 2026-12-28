@@ -108,28 +108,28 @@
     {
       "id": "structure-first",
       "repository": "https://github.com/perhapsspy/structure-first.git",
-      "commit": "41a2b11c844c921faf086c5f36225a1d184631a8",
+      "commit": "1fe92a0828050d95c02ccaf93cbc9fe4a41c7bab",
       "license": "MIT",
       "skills": [
         {
           "id": "structure-first",
           "sourcePath": "skills/structure-first",
           "targetPath": "skills/structure-first",
-          "integrity": "sha256:8362b807411716162e671006d46c0ccd4a04ffe9c493b53932dd337c83985910"
+          "integrity": "sha256:ea6c8be51144607b79b6e77bb19f93fbfab6180e615816b7998e0efdc0de3117"
         }
       ]
     },
     {
       "id": "test-design",
       "repository": "https://github.com/perhapsspy/test-design.git",
-      "commit": "d830988a01e27c38fff859a9bd8c3a0372f5e093",
+      "commit": "b70e0ffc8dffd4bfabc8700b97319e4208637aec",
       "license": "MIT",
       "skills": [
         {
           "id": "test-design",
           "sourcePath": "skills/test-design",
           "targetPath": "skills/test-design",
-          "integrity": "sha256:f12a8f725e5347ebdeb19702859ed4c5a65601be63ce6eaffe56f0885983f8f2"
+          "integrity": "sha256:4842b7ab4fd8b09721148a46032c853bfa108dea641e98df2f6d6c6d04955a09"
         }
       ]
     },

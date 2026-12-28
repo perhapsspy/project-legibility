@@ -9,7 +9,7 @@ Keep tests that catch meaningful regressions. Remove the rest rather than moving
 
 ## Choose what to prove
 
-Name the supported behavior, who relies on it, and one plausible failure that matters. Check existing tests before adding a case. If no meaningful regression needs a new check, do not add one.
+Before implementing, decide how to verify the supported behavior, who relies on it, and one plausible failure that matters. For one-off or exploratory work, prefer direct execution and inspection when sufficient; preserve required gates. Check existing tests before adding a case. Add an automated check only when it protects a meaningful regression not already covered.
 
 Exercise the narrowest stable boundary that can actually fail for that regression. Test a policy at its owning unit, wiring at the wired boundary, and a user interaction or rendered result only when narrower checks cannot expose its failure. Verify our contract with a dependency rather than the dependency itself; use the real dependency in a safe test environment when its semantics are central to the contract.
 

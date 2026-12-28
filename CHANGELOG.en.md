@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.25.1] - 2026-12-28
+
+- Clarify supported-path root-cause correction in structure-first and choosing direct verification before implementation in test-design.
+
 ## [0.25.0] - 2026-12-28
 
 - Replace `project-director` with `project-tracking`: reconcile existing trackers with verified work for single or multiple sessions; no supervisor-only invocation.
