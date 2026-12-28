@@ -1,0 +1,4 @@
+interface:
+  display_name: "project-tracking"
+  short_description: "Keep tracked work aligned with verified outcomes"
+  default_prompt: "Use $project-tracking to reconcile the existing issue and linked project board with this work's verified result."

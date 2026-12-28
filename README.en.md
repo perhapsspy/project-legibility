@@ -100,7 +100,7 @@ In Codex, invoke it explicitly with `$project-legibility:design-review Check whe
 
 ### Optional operational and adoption helpers
 
-- [`project-director`](https://github.com/perhapsspy/project-director) — Explicitly invoke `$project-legibility:project-director` in Codex to coordinate multiple tasks on one board, verify starts and outcomes, and identify when blocked work can resume.
+- [`project-tracking`](https://github.com/perhapsspy/project-director) — Keep existing issues and project boards aligned with actual work and verified results, whether working alone or coordinating sessions.
 - [`agent-cost-efficiency`](https://github.com/perhapsspy/agent-cost-efficiency): Reduce avoidable reading, output, execution, observation, and delegation cost while preserving required verification and result quality.
 - [`project-context-migration`](https://github.com/perhapsspy/project-context): Audit an existing repository with scattered working context and move only the necessary material into the `project-context` structure.
 

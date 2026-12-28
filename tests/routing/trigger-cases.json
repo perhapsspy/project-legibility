@@ -44,18 +44,18 @@
       "rationale": "The request is specifically an adoption migration from scattered context."
     },
     {
-      "id": "project-director-release",
-      "skill": "project-director",
-      "prompt": "Use $project-legibility:project-director to supervise the build, visual review and documentation tasks on the existing release board.",
+      "id": "project-tracking-release",
+      "skill": "project-tracking",
+      "prompt": "Use $project-legibility:project-tracking to supervise the build, visual review and documentation tasks on the existing release board.",
       "expected": "select",
-      "rationale": "The user explicitly assigns oversight of multiple outcomes."
+      "rationale": "The existing release board tracks several deliverables."
     },
     {
-      "id": "project-director-shared-resource",
-      "skill": "project-director",
-      "prompt": "$project-legibility:project-director 프로젝트 감독을 맡아 여러 작업을 끝까지 조율해 줘. 검증 장비가 비는 대로 검수를 재개하고 독립된 문서 작업도 챙겨 줘.",
+      "id": "project-tracking-shared-resource",
+      "skill": "project-tracking",
+      "prompt": "$project-legibility:project-tracking 프로젝트 감독을 맡아 여러 작업을 끝까지 조율해 줘. 검증 장비가 비는 대로 검수를 재개하고 독립된 문서 작업도 챙겨 줘.",
       "expected": "select",
-      "rationale": "The request explicitly assigns multi-task supervision and requires a dependency decision."
+      "rationale": "Tracking coordinated work includes shared resource dependencies."
     },
     {
       "id": "design-review-reuse-decision",
@@ -182,6 +182,20 @@
       "prompt": "Remove redundant screen tests and keep the minimum coverage for authorization through the actual route.",
       "expected": "select",
       "rationale": "Removing assertions while retaining a unique route regression requires test design."
+    },
+    {
+      "id": "project-tracking-single-existing-issue",
+      "skill": "project-tracking",
+      "prompt": "Implement issue #41 on our existing project board, verify and merge it when ready.",
+      "expected": "select",
+      "rationale": "The single owner must maintain the tracked issue and linked board."
+    },
+    {
+      "id": "project-tracking-reconcile",
+      "skill": "project-tracking",
+      "prompt": "최근 main에 들어간 변경과 프로젝트 보드의 오래된 작업 현황을 대조해 정리해 줘.",
+      "expected": "select",
+      "rationale": "Explicit work-status reconciliation."
     }
   ]
 }

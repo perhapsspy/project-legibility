@@ -44,25 +44,25 @@
       "rationale": "New task creation is not a migration from existing context."
     },
     {
-      "id": "project-director-single",
-      "skill": "project-director",
+      "id": "project-tracking-single",
+      "skill": "project-tracking",
       "prompt": "Implement an exporter in three steps and test it.",
       "expected": "do-not-select",
-      "rationale": "Several steps implement one outcome without a supervision assignment."
+      "rationale": "No tracked issue or issue tracker is identified."
     },
     {
-      "id": "project-director-status",
-      "skill": "project-director",
+      "id": "project-tracking-status",
+      "skill": "project-tracking",
       "prompt": "두 이슈의 현재 상태만 요약해 줘.",
       "expected": "do-not-select",
-      "rationale": "A status question does not assign ongoing responsibility."
+      "rationale": "Status-only requests do not authorize tracking changes."
     },
     {
-      "id": "project-director-parallel",
-      "skill": "project-director",
+      "id": "project-tracking-parallel",
+      "skill": "project-tracking",
       "prompt": "Run the two independent checks in parallel.",
       "expected": "do-not-select",
-      "rationale": "Parallel execution does not request supervision."
+      "rationale": "Parallel execution is not inherently tracked work."
     },
     {
       "id": "design-review-settled-copy",

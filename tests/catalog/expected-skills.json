@@ -7,7 +7,7 @@
     "interactive-state-flow",
     "project-context",
     "project-context-migration",
-    "project-director",
+    "project-tracking",
     "source-audit",
     "structure-first",
     "test-design",
