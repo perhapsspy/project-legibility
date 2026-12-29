@@ -1,4 +1,4 @@
-import argparse, pathlib, sys, json, concurrent.futures, subprocess
+import argparse, pathlib, sys, json, subprocess
 import run as m
 from textwrap import dedent as d
 task="docs/tasks/2026/12-26/delivery-recovery"
@@ -261,14 +261,15 @@ def main():
  m.EFFORT=args.effort
  m.SKILL_PATHS={"old":args.baseline_skills.resolve(),"new":args.candidate_skills.resolve()}
  cells=[(c,a) for c in (args.case or m.CASES) for a in ["old","new"]]
- with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
-  for f in concurrent.futures.as_completed([ex.submit(m.run,c) for c in cells]):
-   print(f.result(),flush=True)
+ incomplete=m.run_pairs(cells)
+ failed=bool(incomplete)
  if "resume-cross-boundary" in (args.case or m.CASES):
   for arm in ["old","new"]:
+   if ("resume-cross-boundary",arm) in incomplete:continue
    location=m.ROOT/"runs/resume-cross-boundary"/arm
    import os
    status=subprocess.run([sys.executable,"-B",str(pathlib.Path(__file__).with_name("verify_delivery.py"))],cwd=location,env={**os.environ,"PYTHONPATH":str(location)},capture_output=True,text=True)
    print(arm,"independent delivery checks",status.returncode,status.stdout.strip(),status.stderr.strip(),flush=True)
-   if status.returncode: sys.exit(1)
+   if status.returncode:failed=True
+ if failed:sys.exit(1)
 if __name__=="__main__": main()

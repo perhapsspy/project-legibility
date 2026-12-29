@@ -154,19 +154,33 @@ def run(cell):
    rc=subprocess.run(cmd,cwd=p,stdout=out,stderr=subprocess.STDOUT,timeout=150,check=False).returncode
  except subprocess.TimeoutExpired:rc=124
  acts=[];answer='';usage={}; errors=[]
+ completed=False
  for line in log.read_text(errors='replace').splitlines():
   try:e=json.loads(line)
-  except:continue
+  except ValueError:
+   if rc and line.startswith('error:'):errors.append(line[:250])
+   continue
   if not isinstance(e,dict):continue
-  if e.get('type')=='turn.completed':usage=e.get('usage',{})
+  if e.get('type')=='turn.started':
+   completed=False
+   answer=''
+   usage={}
+  if e.get('type')=='turn.completed':
+   usage=e.get('usage') or {}
+   completed=rc==0 and bool(answer.strip())
+  if e.get('type')=='turn.failed':completed=False
   if e.get('type')=='error' or e.get('type')=='turn.failed':errors.append(str(e.get('message',e.get('error','')))[:250])
   item=e.get('item',{})
-  if e.get('type')=='item.completed':
+  if e.get('type')=='item.completed' and isinstance(item,dict):
    if item.get('type')=='command_execution':
     c=item.get('command','');acts.append({'command':c[:500],'output_chars':len(item.get('aggregated_output','')),'exit':item.get('exit_code')})
-   elif item.get('type')=='agent_message': answer=item.get('text','')
+   elif item.get('type')=='agent_message' and item.get('phase')!='commentary':
+    completed=False
+    answer=item.get('text') or ''
  files_ok = None
- if case in ("design","review","audit","cost","cost-read","structure-review","design-audit-conflict","log-correlation","structure-complex"):
+ if not completed:
+  if not errors:errors.append(f'Incomplete run (exit {rc}): expected an answer and turn.completed')
+ elif case in ("design","review","audit","cost","cost-read","structure-review","design-audit-conflict","log-correlation","structure-complex"):
   files_ok=fixture_tree(p)==before
  elif case=='docs-operational':
   after=fixture_tree(p)
@@ -175,9 +189,20 @@ def run(cell):
   files_ok=fixture_tree(p)=={**before,"README.md":before["README.md"].replace(b"instlal",b"install")}
  elif case=='context-schema':
   files_ok=subprocess.run([sys.executable,'-B','-m','unittest','-q'],cwd=p,capture_output=True).returncode==0
- result=dict(file_check=files_ok,case=case,arm=arm,rc=rc,secs=round(time.monotonic()-start,1),usage=usage,acts=acts,answer=answer[:4000],errors=errors[:2],accept=CASES[case]['accept'])
+ result=dict(completed=completed,file_check=files_ok,case=case,arm=arm,rc=rc,secs=round(time.monotonic()-start,1),usage=usage,acts=acts,answer=answer[:4000],errors=errors[:2],accept=CASES[case]['accept'])
  (ROOT/'results').mkdir(exist_ok=True);(ROOT/'results'/f'{case}-{arm}.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
- return {k:result[k] for k in ['case','arm','rc','secs','usage','errors']},len(acts),answer[:120]
+ return {k:result[k] for k in ['case','arm','rc','completed','file_check','secs','usage','errors']},len(acts),answer[:120]
+
+def run_pairs(cells):
+ # A completed comparison may contain a wrong answer. Keep both arms for judgement.
+ incomplete=set()
+ with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+  for f in concurrent.futures.as_completed([pool.submit(run,c) for c in cells]):
+   summary,count,preview=f.result()
+   print((summary,count,preview),flush=True)
+   if not summary['completed']:incomplete.add((summary['case'],summary['arm']))
+ return incomplete
+
 if __name__=='__main__':
  parser=argparse.ArgumentParser(description="Run isolated paired Codex skill checks. No release or installation changes.")
  parser.add_argument("--baseline-skills",type=Path,required=True)
@@ -201,7 +226,4 @@ if __name__=='__main__':
  SKILL_PATHS={"old":args.baseline_skills.resolve(),"new":args.candidate_skills.resolve()}
  cases=args.case or ["design","review","audit","ordinary","cost-read"]
  cells=[(case,arm) for case in cases for arm in ['old','new']]
- # Maximum two subprocesses at once, independently seeded and ephemeral.
- with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-  for f in concurrent.futures.as_completed([pool.submit(run,c) for c in cells]): print(f.result(),flush=True)
-
+ if run_pairs(cells):sys.exit(1)
