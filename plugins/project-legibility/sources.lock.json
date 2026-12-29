@@ -32,14 +32,14 @@
     {
       "id": "design-review",
       "repository": "https://github.com/perhapsspy/design-review.git",
-      "commit": "e536e407b455ca810e4a4d04a7b124813e2d1b65",
+      "commit": "f7cfa66d9888181de6c9c283e1fdeed5f7309aee",
       "license": "MIT",
       "skills": [
         {
           "id": "design-review",
           "sourcePath": "skills/design-review",
           "targetPath": "skills/design-review",
-          "integrity": "sha256:932f6467759d5902dbe6148bc1f6f68f67c0b07f16ff6d896a1bdc859fdc1fd7"
+          "integrity": "sha256:a88062f3f16f50dc2196df6079b7f0277447d7f8e3779158d6061a1691c04f7f"
         }
       ]
     },

@@ -9,7 +9,7 @@ All listed sources use the MIT License; the license text is included in `LICENSE
 |---|---|---|---|
 | [agent-cost-efficiency](https://github.com/perhapsspy/agent-cost-efficiency) | [`737e366aa32b`](https://github.com/perhapsspy/agent-cost-efficiency/commit/737e366aa32bf9c04a10e9be8752f99620d8c57a) | `agent-cost-efficiency` | MIT |
 | [agents-md-editor](https://github.com/perhapsspy/agents-md-editor) | [`f1fadd24ff7e`](https://github.com/perhapsspy/agents-md-editor/commit/f1fadd24ff7e4084cb73df48fd5110bc9549226b) | `agents-md-editor` | MIT |
-| [design-review](https://github.com/perhapsspy/design-review) | [`e536e407b455`](https://github.com/perhapsspy/design-review/commit/e536e407b455ca810e4a4d04a7b124813e2d1b65) | `design-review` | MIT |
+| [design-review](https://github.com/perhapsspy/design-review) | [`f7cfa66d9888`](https://github.com/perhapsspy/design-review/commit/f7cfa66d9888181de6c9c283e1fdeed5f7309aee) | `design-review` | MIT |
 | [interactive-state-flow](https://github.com/perhapsspy/interactive-state-flow) | [`c5cf6f916d23`](https://github.com/perhapsspy/interactive-state-flow/commit/c5cf6f916d23b890139df5ec79b54c232eba72d7) | `interactive-state-flow` | MIT |
 | [project-context](https://github.com/perhapsspy/project-context) | [`de95da694595`](https://github.com/perhapsspy/project-context/commit/de95da694595161f9e97119284545b7cbff92aac) | `project-context`, `project-context-migration` | MIT |
 | [project-tracking](https://github.com/perhapsspy/project-tracking) | [`268aa7313a08`](https://github.com/perhapsspy/project-tracking/commit/268aa7313a084007beaacf55c9b47129076fb83c) | `project-tracking` | MIT |

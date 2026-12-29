@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.26.1] - 2026-12-29
+
+- In design-review, check consequential reported metrics against their measurement scope and source; distinguish unverified observations from verified results.
+
 ## [0.26.0] - 2026-12-28
 
 - Broaden `tighten-docs` to reader understanding and substantive documentation changes, with proportional coverage, information structure, and evidence checks. Preserve existing safety, ownership and small-edit boundaries.
