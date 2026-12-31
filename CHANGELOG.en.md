@@ -4,6 +4,10 @@ Notable user-visible changes to Project Legibility are recorded here.
 
 ## [Unreleased]
 
+## [0.27.0] - 2026-12-31
+
+- Apply `agent-cost-efficiency` at the start of nontrivial multi-step tool-using tasks. Exclude standalone replies and a single straightforward action; retain the execution guidance body.
+
 ## [0.26.1] - 2026-12-29
 
 - In design-review, check consequential reported metrics against their measurement scope and source; distinguish unverified observations from verified results.

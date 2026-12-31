@@ -4,14 +4,14 @@
     {
       "id": "agent-cost-efficiency",
       "repository": "https://github.com/perhapsspy/agent-cost-efficiency.git",
-      "commit": "737e366aa32bf9c04a10e9be8752f99620d8c57a",
+      "commit": "4e6dddbffebe8aee12063d52017efcfe22d4b541",
       "license": "MIT",
       "skills": [
         {
           "id": "agent-cost-efficiency",
           "sourcePath": "skills/agent-cost-efficiency",
           "targetPath": "skills/agent-cost-efficiency",
-          "integrity": "sha256:be4259f3379807c812d2bb0832897fdc8130c5f64e9dda072f25f822253f8d9f"
+          "integrity": "sha256:7b0f9207f3e61e331ee6196676c5b4a3154ffca526b898d089e91e71c28637c8"
         }
       ]
     },

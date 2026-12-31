@@ -1,6 +1,6 @@
 ---
 name: agent-cost-efficiency
-description: "Reduce avoidable token, time and execution cost for noisy reads, retries, expensive work, polling, browser loops, delegation or repeated compaction. Skip routine small work and ordinary checks."
+description: "Default execution guidance for tool-using tasks. Read and apply before beginning any nontrivial multi-step task, including implementation, investigation, testing, review and operational work, even when individual tool calls seem cheap. Keep ordinary work lightweight; skip standalone replies and a single straightforward action."
 ---
 
 # Agent Cost Efficiency
